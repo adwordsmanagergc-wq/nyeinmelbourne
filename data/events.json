@@ -11,7 +11,7 @@
       "budget"
     ],
     "price_from": 165,
-    "price_text": "$165 early bird (to 30 Nov) · $175 general",
+    "price_text": "$165 early bird (sold out) · $175 general admission",
     "time": "6:00pm – 1:00am (package 8:00pm – 12:30am)",
     "includes": [
       "4.5 hours of all-inclusive beer, wine, bubbles and spirits",
@@ -24,11 +24,11 @@
     "age": "18+",
     "url": "https://www.riverlandbar.com/whats-on/new-years-eve/",
     "featured": true,
-    "blurb": "A riverside party in the old bluestone vaults under Federation Square, with two dance floors and the Yarra right at your feet."
+    "blurb": "Riverland's 20th-birthday NYE party in the bluestone vaults under Federation Square, with two dance floors and the Yarra right at your feet."
   },
   {
     "slug": "rooftop-at-qt-nye",
-    "name": "New Year's Eve at Rooftop at QT",
+    "name": "NYE at Rooftop at QT: Black, White and a Bit of All Right",
     "venue": "Rooftop at QT, QT Melbourne, 133 Russell St",
     "suburb": "Melbourne CBD",
     "area": "Melbourne CBD",
@@ -36,25 +36,25 @@
       "party",
       "rooftop"
     ],
-    "price_from": 295,
-    "price_text": "$295 GA · $395 VIP booth · $450 VIP balcony (2025 prices, 2026 TBC)",
-    "time": "From 7:00pm (2025)",
+    "price_from": 299,
+    "price_text": "$299 per person, all-inclusive",
+    "time": "7:00pm – 1:00am",
     "includes": [
-      "Bottomless drinks",
-      "Canapés and oysters",
-      "Live band and DJs",
-      "Rooftop views of the city fireworks",
-      "VIP booth and balcony upgrades"
+      "Free-flowing drinks",
+      "Premium roaming bites",
+      "Midnight toast",
+      "Zoe Badwi DJ set",
+      "Roaming circus performers"
     ],
     "fireworks": "City fireworks views",
     "age": "18+",
-    "url": "https://www.qthotels.com/melbourne/",
+    "url": "https://www.eventbrite.com/e/new-years-eve-at-rooftop-at-qt-black-white-a-bit-of-all-right-tickets-2004412461630",
     "featured": true,
-    "blurb": "One of the CBD's best-known rooftops, with bottomless drinks, oysters and a live band high above Russell Street."
+    "blurb": "A black-and-white glamour party on the QT rooftop with ARIA-nominated Zoe Badwi on the decks and free-flowing drinks all night."
   },
   {
     "slug": "arbory-afloat-nye",
-    "name": "NYE at Arbory Afloat",
+    "name": "New Year's Eve at Afloat",
     "venue": "Arbory Afloat, 2 Flinders Walk",
     "suburb": "Melbourne CBD",
     "area": "Melbourne CBD",
@@ -62,21 +62,20 @@
       "party",
       "yarra"
     ],
-    "price_from": 225,
-    "price_text": "$225 – $325 (2025 prices, 2026 TBC)",
-    "time": "6:00pm – 1:00am (2025)",
+    "price_from": 275,
+    "price_text": "Main Deck GA $275 · VIP Upper Deck up to $345 · Beach Club cabanas available",
+    "time": "6:00pm – 1:00am (package 8:00pm – 12:00am)",
     "includes": [
-      "Flowing drinks and canapés from 8pm to midnight (2025)",
-      "Pop-up food stations",
-      "DJs and roaming performers",
-      "Main Deck, VIP Upper Deck and Beach Club packages",
-      "Views along the Yarra"
+      "All-inclusive canapés and house drinks 8pm – midnight",
+      "Greek Islands 'Olympus Gold' theme",
+      "DJs and live performers",
+      "Yarra fireworks views"
     ],
     "fireworks": "City fireworks views",
     "age": "18+",
-    "url": "https://arbory.com.au/",
+    "url": "https://www.eventbrite.com.au/e/new-years-eve-at-afloat-202627-main-deck-ga-tickets-1994110467087",
     "featured": false,
-    "blurb": "A floating bar moored on the Yarra beside Flinders Street Station, turned into an all-inclusive river party for the night."
+    "blurb": "A Greek Islands-themed, all-inclusive party on Afloat's floating decks on the Yarra, with fireworks views at midnight."
   },
   {
     "slug": "ponyfish-island-nye",
@@ -89,9 +88,9 @@
       "yarra",
       "budget"
     ],
-    "price_from": 199,
-    "price_text": "$199 – $220 (2025 prices, 2026 TBC)",
-    "time": "8:00pm – 1:00am (2025)",
+    "price_from": 189,
+    "price_text": "GA $189 · Premium reserved seating $275 (+ booking fees)",
+    "time": "8:00pm – 1:00am (Premium from 8pm, GA from 9pm)",
     "includes": [
       "Four-hour inclusive drinks package",
       "Roaming pizza",
@@ -100,7 +99,7 @@
     ],
     "fireworks": "City fireworks views",
     "age": "18+",
-    "url": "https://www.ponyfishisland.com.au/",
+    "url": "https://www.eventbrite.com/e/ponyfish-island-nye-party-20262027-tickets-2002599548157",
     "featured": false,
     "blurb": "A tiny bar built into the pylons of a footbridge in the middle of the Yarra. Few places put you closer to the river on NYE."
   },
@@ -116,8 +115,8 @@
       "budget"
     ],
     "price_from": 155,
-    "price_text": "$155 – $170 (2025 prices, 2026 TBC)",
-    "time": "7:30pm – 12:30am (2025)",
+    "price_text": "$155 first release · $170 second release (+ fees)",
+    "time": "7:30pm – 12:30am",
     "includes": [
       "Five-hour inclusive food and drinks",
       "Unlimited bubbles, beer, wine and spirits",
@@ -127,7 +126,7 @@
     ],
     "fireworks": "City fireworks views",
     "age": "18+",
-    "url": "https://thegeneralassembly.com.au/",
+    "url": "https://thegeneralassembly.com.au/new-years-eve/",
     "featured": false,
     "blurb": "A big riverside brewpub on South Wharf with one of the better-value all-inclusive packages on the Yarra."
   },
@@ -143,8 +142,8 @@
       "budget"
     ],
     "price_from": 150,
-    "price_text": "$150 early bird · $170 general (2024 prices, 2026 TBC)",
-    "time": "Evening (times TBC)",
+    "price_text": "$150 first release · $165 second & final release",
+    "time": "Doors 7:00pm · drinks package 8:00pm – 12:00am",
     "includes": [
       "All-inclusive drinks and food package",
       "Cocktail on arrival",
@@ -153,7 +152,7 @@
     ],
     "fireworks": "City fireworks views",
     "age": "18+",
-    "url": "https://www.theboatbuildersyard.com.au/",
+    "url": "https://theboatbuildersyard.com.au/new-years-eve/",
     "featured": false,
     "blurb": "A sprawling waterfront beer garden next to the Polly Woodside tall ship, with an all-inclusive party package."
   },
@@ -169,8 +168,8 @@
       "budget"
     ],
     "price_from": 160,
-    "price_text": "From $160 (2025 price; call for 2026 rates)",
-    "time": "Evening into the early hours",
+    "price_text": "GA $160 · Platinum $215",
+    "time": "8:00pm – 2:30am",
     "includes": [
       "All-inclusive bar and cocktail food",
       "Multiple DJs and live vocalists",
@@ -179,7 +178,7 @@
     ],
     "fireworks": "City fireworks views",
     "age": "18+",
-    "url": "https://nyeh2o.com.au/",
+    "url": "https://nyeh2o.com.au/buy-tickets-to-new-years-eve-melbourne.html",
     "featured": false,
     "blurb": "An all-inclusive party on the top floor of Southgate, with a terrace looking straight across the river to the city."
   },
@@ -194,9 +193,9 @@
       "rooftop",
       "budget"
     ],
-    "price_from": 175,
-    "price_text": "$175 GA · $385 VIP (2025 prices, 2026 TBC)",
-    "time": "3:00pm – 1:00am (2025)",
+    "price_from": 250,
+    "price_text": "$250pp + 4% booking fee",
+    "time": "Public 3–6pm · ticket holders from 6pm · package 7:00pm – 12:30am",
     "includes": [
       "Unlimited drinks package",
       "DJs all night",
@@ -204,7 +203,7 @@
     ],
     "fireworks": "City fireworks views",
     "age": "18+",
-    "url": "https://www.transporthotel.com.au/",
+    "url": "https://www.transporthotel.com.au/events/new-years-eve-at-transit-rooftop-bar",
     "featured": false,
     "blurb": "A rooftop above Federation Square, right in the middle of the action, with DJs from the afternoon until 1am."
   },
@@ -219,8 +218,8 @@
       "budget"
     ],
     "price_from": 25,
-    "price_text": "$25pp guaranteed entry incl. a pint or cocktail (2025, TBC)",
-    "time": "11:00am – 1:00am (2025)",
+    "price_text": "$25pp + 4% booking fee (guaranteed entry incl. a pint or cocktail)",
+    "time": "Live band 4–7pm · DJs 7pm – 1am",
     "includes": [
       "Guaranteed entry",
       "A pint or cocktail included",
@@ -229,7 +228,7 @@
     ],
     "fireworks": "Fed Square fireworks",
     "age": "18+ (check with venue)",
-    "url": "https://www.transporthotel.com.au/events/new-years-eve-2025-at-transport-public-bar",
+    "url": "https://www.transporthotel.com.au/events/new-years-eve-at-transport-public-bar",
     "featured": false,
     "blurb": "The cheapest guaranteed-entry option at Fed Square: a ground-floor pub with bands, DJs and the countdown on the big screens."
   },
@@ -244,9 +243,9 @@
       "rooftop",
       "budget"
     ],
-    "price_from": 179,
-    "price_text": "$179 first release · $199 second release (2025 prices, 2026 TBC)",
-    "time": "7:00pm – 1:00am (2025)",
+    "price_from": 159,
+    "price_text": "$159 first release · $169 second · $179 final (+ fees)",
+    "time": "Drinks package 8:00pm – 12:00am",
     "includes": [
       "Four-hour drinks package (beer, wine, spirits)",
       "Roaming canapés",
@@ -255,7 +254,7 @@
     ],
     "fireworks": "City fireworks views",
     "age": "18+",
-    "url": "https://bourkestreetimperial.com/",
+    "url": "https://bourkestreetimperial.com/events/new-years-eve-rooftop-party/",
     "featured": false,
     "blurb": "A pub rooftop at the top of Bourke Street with a four-hour drinks package at a mid-range price."
   },
@@ -270,9 +269,9 @@
       "rooftop",
       "budget"
     ],
-    "price_from": 120,
-    "price_text": "$120 – $160 Classic · $160 – $200 Fancy (2025 prices, 2026 TBC)",
-    "time": "From 8:00pm (2025)",
+    "price_from": 65,
+    "price_text": "Fireworks Pass $65 · Silver $195 · Gold $230 (first release, + booking fee)",
+    "time": "7:00pm – 1:00am (drinks 8pm – midnight)",
     "includes": [
       "Roaming bites",
       "Flowing drinks",
@@ -281,7 +280,7 @@
     ],
     "fireworks": "City fireworks views",
     "age": "18+",
-    "url": "https://www.goodheavens.com.au/",
+    "url": "https://www.goodheavens.com.au/nye-2026",
     "featured": false,
     "blurb": "A breezy rooftop above Bourke Street with two package levels and some of the cheapest early-bird tickets in the CBD."
   },
@@ -295,9 +294,9 @@
       "party",
       "rooftop"
     ],
-    "price_from": 300,
-    "price_text": "$300 GA · VIP tables and lounges available (2025 prices, 2026 TBC)",
-    "time": "8:00pm – 1:00am (2025)",
+    "price_from": 250,
+    "price_text": "GA $250 · Outdoor VIP $400 · VVIP lounge for 12 $8,000",
+    "time": "8:00pm – 1:00am (package 8pm – midnight)",
     "includes": [
       "Premium sparkling, wine, beer and cocktails",
       "Oyster station and canapés",
@@ -307,7 +306,7 @@
     ],
     "fireworks": "City fireworks views",
     "age": "18+",
-    "url": "https://www.pullmanmelbournecitycentre.com.au/meetings-and-events/blossom-rooftop-bar",
+    "url": "https://www.blossomrooftop.com.au/events-whats-on/nye-2026-party",
     "featured": false,
     "blurb": "A 14th-floor rooftop on Swanston Street with oysters, wood-fired pizza and a premium drinks package."
   },
@@ -321,9 +320,9 @@
       "party",
       "rooftop"
     ],
-    "price_from": 299,
-    "price_text": "From $299 · VIP and Platinum packages",
-    "time": "8:00pm – 1:00am",
+    "price_from": 95,
+    "price_text": "From $95 · lounge walk-ins welcome",
+    "time": "Early session 5:00pm – 8:00pm · late session 8:00pm – 1:00am",
     "includes": [
       "Bottomless beverage package",
       "Roaming canapés and oysters",
@@ -347,9 +346,9 @@
       "rooftop",
       "dining"
     ],
-    "price_from": 150,
-    "price_text": "$150 – $399 (2025 prices, 2026 TBC)",
-    "time": "5:00pm – 12:30am (2025)",
+    "price_from": 289,
+    "price_text": "$289 early bird (up to $379)",
+    "time": "8:30pm – 12:30am",
     "includes": [
       "Optional four-course dinner at DOLLY",
       "Rooftop pool bar access",
@@ -359,9 +358,9 @@
     ],
     "fireworks": "City fireworks views",
     "age": "18+",
-    "url": "https://www.lesplashmelbourne.com/",
+    "url": "https://www.eventbrite.com.au/e/new-years-eve-2026-rooftop-party-at-le-meridien-melbourne-tickets-2004632130666",
     "featured": false,
-    "blurb": "A rooftop pool bar on a new CBD hotel, with options from party-only to dinner downstairs then the roof for midnight."
+    "blurb": "An 80s and 90s rooftop party paying tribute to the old Metro nightclub, with four hours of free-flowing drinks and an oyster bar on Le Méridien's pool deck."
   },
   {
     "slug": "farmers-daughters-rooftop-nye",
@@ -426,7 +425,7 @@
       "vantage"
     ],
     "price_from": 300,
-    "price_text": "$300 per adult (2024 price, 2026 TBC)",
+    "price_text": "$300 per adult (18+) · premium drinks upgrade +$50",
     "time": "8:00pm – 1:00am",
     "includes": [
       "Drinks package (beer, wine, sparkling)",
@@ -437,7 +436,7 @@
     ],
     "fireworks": "Both, from 285m up",
     "age": "Check with venue",
-    "url": "https://www.melbourneskydeck.com.au/nye-expression-of-interest/",
+    "url": "https://www.melbourneskydeck.com.au/new-years-eve/",
     "featured": true,
     "blurb": "Watch the rooftop fireworks from above, on the 88th floor of Eureka Tower: the highest NYE party in town."
   },
@@ -453,8 +452,8 @@
       "budget"
     ],
     "price_from": 159,
-    "price_text": "$159 early bird · $169 · $179 (2025 prices, 2026 TBC)",
-    "time": "From 7:00pm (2025)",
+    "price_text": "Rooftop $159 early bird · $169 · $179 · Ground floor $55",
+    "time": "Rooftop package 7:00pm – 11:00pm · venue open to 3am",
     "includes": [
       "Four-hour bottomless beverage package",
       "Oyster station and canapés",
@@ -463,7 +462,7 @@
     ],
     "fireworks": "Distant skyline views",
     "age": "18+",
-    "url": "https://provincialhotel.com.au/whats-on/",
+    "url": "https://provincialhotel.com.au/events/new-years-eve/",
     "featured": false,
     "blurb": "A Brunswick Street rooftop with a bottomless package, for a Fitzroy night out with the city on the horizon."
   },
@@ -501,9 +500,9 @@
       "party",
       "rooftop"
     ],
-    "price_from": 300,
-    "price_text": "$300pp (2025 price, 2026 TBC)",
-    "time": "7:00pm – 1:00am (2025)",
+    "price_from": 175,
+    "price_text": "Standard package from $175 · Cocktail package up to $266 (+ Eventbrite fees)",
+    "time": "5:00pm – 1:00am (package 8:00pm – 12:00am)",
     "includes": [
       "Cocktail on arrival",
       "Food by Karen Martini",
@@ -513,7 +512,7 @@
     ],
     "fireworks": "City fireworks views",
     "age": "18+",
-    "url": "https://johnnysgreenroom.com/",
+    "url": "https://www.eventbrite.com/e/new-years-eve-at-johnnys-green-room-tickets-2002609342452",
     "featured": false,
     "blurb": "A Lygon Street rooftop with Italian beach-club energy, food from Karen Martini and drinks until 1am."
   },
@@ -529,7 +528,7 @@
       "budget"
     ],
     "price_from": 150,
-    "price_text": "$150 early bird · $180 general",
+    "price_text": "$150 early bird · $180 general (2025 prices, 2026 TBC)",
     "time": "Rooftop from 7:00pm · package 8:00pm – midnight",
     "includes": [
       "Four-hour drinks package (tap beer, house wine, basic spirits, slushies)",
@@ -603,9 +602,9 @@
     "categories": [
       "party"
     ],
-    "price_from": null,
-    "price_text": "TBA (see official ticketing)",
-    "time": "Afternoon until after midnight (2025 ran to 1:30am)",
+    "price_from": 189.9,
+    "price_text": "Second release $189.90 + fees · third release $199.90 · VIP $299",
+    "time": "Gates 5:00pm – 1:30am",
     "includes": [
       "Major Lazer, Flight Facilities (DJ), DJ Seinfeld (live), Todd Terje (DJ), Helena Hauff, CC:DISCO! and more",
       "Special guest for the midnight countdown",
@@ -615,7 +614,7 @@
     "age": "18+ (2025; confirm for 2026)",
     "url": "https://nyatthebowl.com.au/",
     "featured": true,
-    "blurb": "Melbourne's inner-city NYE festival returns for its second year, with Major Lazer headlining the Sidney Myer Music Bowl."
+    "blurb": "Three stages in the Kings Domain gardens with Major Lazer, Mall Grab, Flight Facilities (DJ) and more, from afternoon sun to after midnight."
   },
   {
     "slug": "sea-life-melbourne-nye",
@@ -627,18 +626,18 @@
       "party",
       "yarra"
     ],
-    "price_from": null,
-    "price_text": "TBA (2026 details not yet released)",
-    "time": "8:00pm – 1:00am (2025)",
+    "price_from": 99,
+    "price_text": "$99pp + booking fee (drinks at bar prices)",
+    "time": "8:00pm – 1:00am",
     "includes": [
-      "Street food stalls",
-      "Entertainment",
-      "Riverside fireworks views",
-      "After-dark access to the aquarium (check)"
+      "Welcome drink",
+      "Roving food until midnight",
+      "DJ and live entertainment",
+      "Riverside fireworks views"
     ],
     "fireworks": "City fireworks views",
-    "age": "Check with venue",
-    "url": "https://www.visitsealife.com/melbourne/",
+    "age": "18+",
+    "url": "https://www.eventbrite.com.au/e/dive-into-2027-new-years-eve-at-sea-life-melbourne-aquarium-tickets-2005111745206",
     "featured": false,
     "blurb": "A riverside party at the aquarium on the Yarra, with street food, entertainment and a view of the fireworks."
   },
@@ -761,8 +760,8 @@
       "budget"
     ],
     "price_from": 170,
-    "price_text": "$170pp (2025 price, 2026 TBC)",
-    "time": "From 7:30pm, open until 1am (2025)",
+    "price_text": "$170pp + booking fee",
+    "time": "7:30pm – 12:30am",
     "includes": [
       "Three-course dinner",
       "Sparkling or beer",
@@ -770,7 +769,7 @@
     ],
     "fireworks": "Southbank fireworks views",
     "age": "Check with venue",
-    "url": "https://hophaus.com.au/",
+    "url": "https://hophaus.com.au/events/new-years-eve-dining/",
     "featured": false,
     "blurb": "A German beer hall on the Southgate riverfront with a set NYE dinner and the bar open until 1am."
   },
@@ -787,7 +786,7 @@
       "budget"
     ],
     "price_from": 175,
-    "price_text": "$175pp + booking fee · kids menu $50 (12 and under)",
+    "price_text": "$175pp + booking fee · kids $50 — dining now booked out (bar walk-ins only)",
     "time": "Bookings from 7:00pm",
     "includes": [
       "Three-course NYE dinner",
@@ -812,9 +811,9 @@
       "family",
       "budget"
     ],
-    "price_from": 125,
-    "price_text": "$125 adults · $65 kids (2025 prices, 2026 TBC)",
-    "time": "Sunset 5:30pm · Countdown 8:00pm (2025)",
+    "price_from": 128,
+    "price_text": "$128pp · kids (2–12) $68pp",
+    "time": "Sittings from 5:30pm",
     "includes": [
       "Three-course Lebanese mezze",
       "Live Lebanese drummers",
@@ -823,7 +822,7 @@
     ],
     "fireworks": "Nearby Docklands fireworks",
     "age": "All ages",
-    "url": "https://www.melbourne.byblosbar.com.au/",
+    "url": "https://www.melbourne.byblosbar.com.au/new-years-eve",
     "featured": false,
     "blurb": "A Lebanese feast on the Docklands waterfront with drummers, a kids' price and two sittings."
   },
@@ -839,9 +838,9 @@
       "family",
       "budget"
     ],
-    "price_from": 110,
-    "price_text": "$110 adults · $50 kids · minimum 4 guests (2025 prices, 2026 TBC)",
-    "time": "6:30pm – 11:30pm, two seatings (2025)",
+    "price_from": 95,
+    "price_text": "Dinner $95 · kids 4–11 $45 · bottomless drinks & bites $170",
+    "time": "Dinner 6:00pm – 9:00pm or 9:30pm – 12:30am · bottomless 9:30pm – 12:30am",
     "includes": [
       "Mediterranean shared banquet",
       "Sparkling welcome",
@@ -849,7 +848,7 @@
     ],
     "fireworks": "Riverside views",
     "age": "All ages",
-    "url": "https://rubyriviera.store/",
+    "url": "https://rubyriviera.com.au/nye/",
     "featured": false,
     "blurb": "A Mediterranean taberna on South Wharf with a shared banquet and a kids' price, ideal for a group dinner by the river."
   },
@@ -863,17 +862,16 @@
       "dining",
       "party"
     ],
-    "price_from": 149,
-    "price_text": "Dining $149 (+$150 drinks) · cocktail party $230 (2025 prices, 2026 TBC)",
-    "time": "Dining 5:00pm & 8:00pm · party 7:30pm – 12:30am (2025)",
+    "price_from": 195,
+    "price_text": "Five-course dinner $195pp (à la carte bookings until 7:30pm)",
+    "time": "From 8:00pm",
     "includes": [
-      "Five-course menu option",
-      "Cocktail party with canapés",
-      "Live saxophone and burlesque performers"
+      "Five-course tasting menu",
+      "Music and midnight countdown"
     ],
     "fireworks": "No direct view",
     "age": "18+ (party)",
-    "url": "https://www.blackbirdmelbourne.com.au/",
+    "url": "https://www.blackbirdmelbourne.com.au/new-years-eve",
     "featured": false,
     "blurb": "A Flinders Lane bar and grill offering either a five-course dinner or a glamorous cocktail party with live sax."
   },
@@ -888,7 +886,7 @@
       "dining"
     ],
     "price_from": 99,
-    "price_text": "Lounge $99 · Lillian $165 · Dining Room $330 (2025 prices, 2026 TBC)",
+    "price_text": "Lounge $99 · Lillian $165 · Dining Room $315",
     "time": "12:00pm – 11:00pm (2025)",
     "includes": [
       "Chef's selection menus",
@@ -898,7 +896,7 @@
     ],
     "fireworks": "No direct view",
     "age": "Check with venue",
-    "url": "https://societyrestaurant.com/",
+    "url": "https://societyrestaurant.com/whats-on/new-years-eve/",
     "featured": false,
     "blurb": "One of Melbourne's grandest dining rooms, with three price levels from the lounge to the full dining room."
   },
@@ -992,8 +990,8 @@
       "party",
       "yarra"
     ],
-    "price_from": 299,
-    "price_text": "$299 – $375 per adult",
+    "price_from": 335,
+    "price_text": "Platinum $335 per adult (Gold $299 sold out)",
     "time": "About 4 hours",
     "includes": [
       "Music and dancing",
@@ -1044,8 +1042,8 @@
       "yarra",
       "budget"
     ],
-    "price_from": 125,
-    "price_text": "$125 adult · $109 teen · $79 child (2–12)",
+    "price_from": 150,
+    "price_text": "$150 adult · $125 teen (13–17) · $99 child (2–12)",
     "time": "8:00pm – 9:30pm (check-in 7:30pm)",
     "includes": [
       "1.5-hour sunset cruise past Southbank and Flinders Street Station",
@@ -1143,7 +1141,7 @@
   {
     "slug": "city-of-melbourne-celebration-zones",
     "name": "City of Melbourne Celebration Zones",
-    "venue": "Docklands, Kings Domain, Treasury Gardens & Flagstaff Gardens",
+    "venue": "Kings Domain, Docklands & Flagstaff Gardens",
     "suburb": "Melbourne",
     "area": "Melbourne CBD",
     "categories": [
@@ -1152,8 +1150,8 @@
       "vantage"
     ],
     "price_from": 0,
-    "price_text": "Free, no booking (2025 format; 2026 plans TBA)",
-    "time": "6:00pm – 1:00am (2025)",
+    "price_text": "Free, no booking",
+    "time": "6:00pm – 1:00am",
     "includes": [
       "9:30pm family fireworks and midnight fireworks",
       "DJs, silent discos and dance workshops",
@@ -1179,8 +1177,8 @@
       "party"
     ],
     "price_from": 0,
-    "price_text": "Free entry to the Main Square (2025, 2026 TBC)",
-    "time": "From 7:00pm (2025)",
+    "price_text": "Free entry to the Main Square",
+    "time": "From 7:00pm",
     "includes": [
       "Melbourne DJs on the main stage",
       "Fireworks around 9:28pm and at midnight (2025)",
@@ -1229,9 +1227,9 @@
     "categories": [
       "family"
     ],
-    "price_from": null,
-    "price_text": "TBA (see Arts Centre Melbourne)",
-    "time": "Matinee and evening sessions (past years: 2pm and 8pm)",
+    "price_from": 79,
+    "price_text": "$79 – $199",
+    "time": "30 Dec 2pm · 31 Dec 2pm & 8pm",
     "includes": [
       "John Foreman's 60-piece Australian Pops Orchestra",
       "Guest musical-theatre stars",
@@ -1239,8 +1237,902 @@
     ],
     "fireworks": "No view (indoor concert)",
     "age": "All ages",
-    "url": "https://www.artscentremelbourne.com.au/whats-on/2026/classical-music/nye-and-the-day-before",
+    "url": "https://apoconcerts.com/",
     "featured": false,
     "blurb": "A long-running NYE gala concert at Hamer Hall, with a matinee that suits families and an evening show for adults."
+  },
+  {
+    "slug": "arbory-bar-eatery-nye",
+    "name": "New Year's Eve at Arbory Bar & Eatery",
+    "venue": "Arbory Bar & Eatery, 1 Flinders Walk",
+    "suburb": "Melbourne CBD",
+    "area": "Melbourne CBD",
+    "categories": [
+      "party",
+      "yarra"
+    ],
+    "price_from": 175,
+    "price_text": "$175 general admission",
+    "time": "6:00pm – 1:00am (package 8:00pm – 12:00am)",
+    "includes": [
+      "All-inclusive canapés and house drinks 8pm – midnight",
+      "Live entertainment and DJs",
+      "Riverside fireworks views"
+    ],
+    "fireworks": "City fireworks views",
+    "age": "18+",
+    "url": "https://www.eventbrite.com.au/e/new-years-eve-at-arbory-bar-eatery-202627-tickets-1996068054283",
+    "featured": false,
+    "blurb": "An all-inclusive riverside party at Arbory on Flinders Walk, with flowing drinks, roaming canapés and front-row Yarra views."
+  },
+  {
+    "slug": "man-mo-wtc-nye",
+    "name": "A Cantonese New Year's Eve at Man Mo",
+    "venue": "Man Mo, 18-38 Siddeley St (WTC Wharf)",
+    "suburb": "Docklands",
+    "area": "Docklands",
+    "categories": [
+      "dining",
+      "yarra"
+    ],
+    "price_from": 100,
+    "price_text": "$100 – $250",
+    "time": "5:30pm – 12:00am",
+    "includes": [
+      "New Year's Eve banquet with a glass of wine",
+      "Full à la carte menu also available"
+    ],
+    "fireworks": "Riverside views",
+    "age": "All ages",
+    "url": "https://www.sevenrooms.com/explore/manwowtc/reservations/create/search?date=2026-12-31&start_time=ALL",
+    "featured": false,
+    "blurb": "Refined Cantonese banquets on the Yarra at WTC Wharf, with lunch and dinner sittings right through to midnight."
+  },
+  {
+    "slug": "savoy-alexander-bar-nye",
+    "name": "New Year's Eve at Alexander Bar, The Savoy",
+    "venue": "Alexander Bar, The Savoy Hotel on Little Collins, 630 Little Collins St",
+    "suburb": "Melbourne CBD",
+    "area": "Melbourne CBD",
+    "categories": [
+      "dining"
+    ],
+    "price_from": 120,
+    "price_text": "$120 per person",
+    "time": "6:00pm – 9:00pm",
+    "includes": [
+      "Plated festive dinner",
+      "Glass of sparkling on arrival"
+    ],
+    "fireworks": "No direct view",
+    "age": "Check with venue",
+    "url": "https://savoyhotelmelbourne.com/things-to-do/new-years-eve/",
+    "featured": false,
+    "blurb": "A festive plated dinner with sparkling on arrival at The Savoy's Alexander Bar, an easy early start before the fireworks."
+  },
+  {
+    "slug": "aru-nye",
+    "name": "New Year's Eve at Aru",
+    "venue": "Aru, 268 Little Collins St",
+    "suburb": "Melbourne CBD",
+    "area": "Melbourne CBD",
+    "categories": [
+      "fine-dining",
+      "dining"
+    ],
+    "price_from": 195,
+    "price_text": "$195 per person",
+    "time": "5:30pm – 12:00am",
+    "includes": [
+      "Four-course wood-fired set menu",
+      "Champagnes by the glass"
+    ],
+    "fireworks": "No direct view",
+    "age": "Check with venue",
+    "url": "https://www.sevenrooms.com/explore/aru/reservations/create/search?date=2026-12-31&venues=aru%2Csaadi",
+    "featured": false,
+    "blurb": "A four-course menu cooked over wood fire at Aru, with a list of Champagnes open by the glass."
+  },
+  {
+    "slug": "saadi-nye",
+    "name": "New Year's Eve at SAADI",
+    "venue": "SAADI, 18 Punch Ln",
+    "suburb": "Melbourne CBD",
+    "area": "Melbourne CBD",
+    "categories": [
+      "dining"
+    ],
+    "price_from": 130,
+    "price_text": "$130 per person",
+    "time": "5:30pm – 10:00pm",
+    "includes": [
+      "Special NYE menu",
+      "'Mango Fiesta' dessert"
+    ],
+    "fireworks": "No direct view",
+    "age": "Check with venue",
+    "url": "https://www.saadimelbourne.com/new-years-eve-2026",
+    "featured": false,
+    "blurb": "A spice-and-fire South Asian NYE menu at SAADI, finishing with its own Mango Fiesta dessert."
+  },
+  {
+    "slug": "bangpop-nye",
+    "name": "New Year's Eve at BangPop",
+    "venue": "BangPop, 35 South Wharf Promenade",
+    "suburb": "South Wharf",
+    "area": "Southbank & South Wharf",
+    "categories": [
+      "dining",
+      "party",
+      "yarra"
+    ],
+    "price_from": 75,
+    "price_text": "$75 – $255",
+    "time": "8:00pm – 1:00am",
+    "includes": [
+      "Thai sharing banquets or à la carte",
+      "Riverside Terrace with 3-hour drinks package",
+      "Table for the night"
+    ],
+    "fireworks": "Riverside views",
+    "age": "Check with venue",
+    "url": "https://bangpop.com.au/new-years-eve-melbourne-2026/",
+    "featured": false,
+    "blurb": "Thai street food, colourful cocktails and a riverside terrace at South Wharf, with your table kept for the countdown."
+  },
+  {
+    "slug": "plus-5-nye",
+    "name": "New Year's Eve at Plus 5",
+    "venue": "Plus 5, 37 South Wharf Promenade",
+    "suburb": "South Wharf",
+    "area": "Southbank & South Wharf",
+    "categories": [
+      "dining",
+      "party",
+      "yarra"
+    ],
+    "price_from": 59,
+    "price_text": "$59 – $99",
+    "time": "6:00pm – 1:00am (DJ 9pm – 1am)",
+    "includes": [
+      "Riverside Terrace Feed Me menu or Indoor Cocktail Party",
+      "Spritz on arrival",
+      "Gelato and sorbet"
+    ],
+    "fireworks": "Promenade views (not guaranteed)",
+    "age": "Check with venue",
+    "url": "https://www.plus5bar.com.au/new-years-eve-2026",
+    "featured": false,
+    "blurb": "Riverside spritzes, a sharing menu and a late DJ at Plus 5 on the South Wharf promenade."
+  },
+  {
+    "slug": "botanical-hotel-nye",
+    "name": "New Year's Eve at the Botanical Hotel",
+    "venue": "Botanical Hotel, 169 Domain Rd",
+    "suburb": "South Yarra",
+    "area": "Richmond & South Yarra",
+    "categories": [
+      "dining",
+      "party"
+    ],
+    "price_from": 165,
+    "price_text": "$165 – $345",
+    "time": "7:00pm – 1:00am",
+    "includes": [
+      "Four-course New York-inspired menu by Donovan Cooke, or party package",
+      "Canapés and flowing drinks (party)",
+      "DJ Chelsea Wilson and sax by Jake Mason"
+    ],
+    "fireworks": "No direct view",
+    "age": "18+ (check with venue)",
+    "url": "https://botanicalhotel.com.au/whats-on/current-events/new-years-eve-at-botanical-hotel/",
+    "featured": false,
+    "blurb": "A New York after-dark themed night at the Botanical, with a four-course dinner or straight-to-the-party package."
+  },
+  {
+    "slug": "cargo-docklands-nye",
+    "name": "New Year's Eve at Cargo",
+    "venue": "Cargo Bar & Eatery, 55A NewQuay Promenade",
+    "suburb": "Docklands",
+    "area": "Docklands",
+    "categories": [
+      "dining",
+      "family"
+    ],
+    "price_from": 69,
+    "price_text": "Early sitting from $69 (kids pricing available) · late sitting $195 with 4-hour drinks",
+    "time": "5:00pm – 12:00am (early 5–6pm bookings · late 8pm & 8:30pm)",
+    "includes": [
+      "Two-course early sitting",
+      "Three-course late sitting with 4-hour house beverage package"
+    ],
+    "fireworks": "Docklands fireworks views",
+    "age": "All ages (early sitting)",
+    "url": "https://cargorestaurant.com.au/whats-on/new-years-eve-at-cargo",
+    "featured": false,
+    "blurb": "Waterfront dining at NewQuay with a family-friendly early sitting or a late dinner with drinks for the midnight fireworks."
+  },
+  {
+    "slug": "coupette-nye",
+    "name": "New Year's Eve at Coupette",
+    "venue": "Coupette, 90 Queens Bridge St",
+    "suburb": "Southbank",
+    "area": "Southbank & South Wharf",
+    "categories": [
+      "dining"
+    ],
+    "price_from": 175,
+    "price_text": "$175 per person (after-party at Hannah St Hotel extra)",
+    "time": "6:00pm – 10:30pm",
+    "includes": [
+      "Seafood entrées and shared rib eye",
+      "Dessert flight",
+      "Optional wine pairings"
+    ],
+    "fireworks": "No direct view",
+    "age": "Check with venue",
+    "url": "https://coupettemelbourne.com.au/",
+    "featured": false,
+    "blurb": "A share-style NYE dinner at Coupette, with the option to kick on at Hannah St Hotel's rooftop."
+  },
+  {
+    "slug": "hannah-st-hotel-nye",
+    "name": "The Late Set at Hannah St Hotel",
+    "venue": "Terrace Lounge (Level 10), Hannah St Hotel, 19 Walker St",
+    "suburb": "Southbank",
+    "area": "Southbank & South Wharf",
+    "categories": [
+      "party",
+      "rooftop"
+    ],
+    "price_from": 295,
+    "price_text": "$295 per person",
+    "time": "8:00pm – 1:00am",
+    "includes": [
+      "Free-flowing sparkling, wine, beer and spirits",
+      "Roaming canapés",
+      "Champagne at midnight",
+      "DJ Mike Gurrieri"
+    ],
+    "fireworks": "City fireworks views",
+    "age": "18+",
+    "url": "https://hannahsthotel.com/whats-on/",
+    "featured": false,
+    "blurb": "A rooftop terrace party above Southbank with lobster rolls, free-flowing drinks and a Champagne countdown."
+  },
+  {
+    "slug": "crane-bar-1-hotel-nye",
+    "name": "Miami Nights NYE at Crane Bar & Lounge",
+    "venue": "Crane Bar & Lounge, 1 Hotel Melbourne, 9 Maritime Pl",
+    "suburb": "Docklands",
+    "area": "Docklands",
+    "categories": [
+      "party",
+      "yarra"
+    ],
+    "price_from": 160,
+    "price_text": "$160 – $195",
+    "time": "8:00pm – 1:00am",
+    "includes": [
+      "Premium drinks and Hugo Spritzes",
+      "Roaming bites, ceviche bar and desserts",
+      "Midnight snacks",
+      "DJs Nacana and Double Touch"
+    ],
+    "fireworks": "Riverside views",
+    "age": "18+",
+    "url": "https://www.1hotels.com/melbourne/do/events/miami-nights-nye-at-crane-bar",
+    "featured": false,
+    "blurb": "A Miami neon-themed party on the riverside terrace at 1 Hotel Melbourne."
+  },
+  {
+    "slug": "from-here-by-mike-nye",
+    "name": "New Year's Eve at From Here By Mike",
+    "venue": "From Here by Mike, 1 Hotel Melbourne, 9 Maritime Pl",
+    "suburb": "Docklands",
+    "area": "Docklands",
+    "categories": [
+      "dining"
+    ],
+    "price_from": 275,
+    "price_text": "$275 per person",
+    "time": "Seatings 5:30pm and 8:30pm",
+    "includes": [
+      "Shared feast menu",
+      "Glass of Champagne on arrival",
+      "Bombe Alaska finale"
+    ],
+    "fireworks": "No direct view",
+    "age": "Check with venue",
+    "url": "https://www.sevenrooms.com/experiences/fromherebymike/new-year-s-eve-at-from-here-by-mike-4606161044750336",
+    "featured": false,
+    "blurb": "A generous shared NYE feast at 1 Hotel's restaurant, with two seatings and a tableside bombe Alaska."
+  },
+  {
+    "slug": "eureka-89-nye",
+    "name": "New Year's Eve at Eureka 89",
+    "venue": "Eureka 89, Level 89, 7 Riverside Quay",
+    "suburb": "Southbank",
+    "area": "Southbank & South Wharf",
+    "categories": [
+      "fine-dining",
+      "dining",
+      "vantage"
+    ],
+    "price_from": 615,
+    "price_text": "$615 – $695",
+    "time": "7:30pm – 12:30am",
+    "includes": [
+      "Six-course menu",
+      "Premium beverage package"
+    ],
+    "fireworks": "Both, from level 89",
+    "age": "Check with venue",
+    "url": "https://eureka89.com.au/new-years-eve/",
+    "featured": false,
+    "blurb": "A six-course dinner with a premium drinks package 89 floors above the city."
+  },
+  {
+    "slug": "fleet-rooftop-bar-nye",
+    "name": "New Year's Eve at Fleet Rooftop Bar",
+    "venue": "Fleet Rooftop Bar, 1 Queen St",
+    "suburb": "Melbourne CBD",
+    "area": "Melbourne CBD",
+    "categories": [
+      "party",
+      "rooftop"
+    ],
+    "price_from": 360,
+    "price_text": "$360 – $390 (window seating at the top tier)",
+    "time": "8:30pm – 1:00am",
+    "includes": [
+      "Premium free-flowing drinks",
+      "Live seafood station and carving trolley",
+      "Live DJs"
+    ],
+    "fireworks": "City fireworks views",
+    "age": "18+",
+    "url": "https://fleetrooftopbar.com.au/new-years-eve-at-fleet-rooftop-bar/",
+    "featured": false,
+    "blurb": "A premium all-inclusive rooftop night over Flinders St and the Yarra with a seafood station and DJs."
+  },
+  {
+    "slug": "goldilocks-rooftop-nye",
+    "name": "New Year's Eve at Goldilocks Rooftop Bar",
+    "venue": "Goldilocks Rooftop Bar, Level 5, 264 Swanston St",
+    "suburb": "Melbourne CBD",
+    "area": "Melbourne CBD",
+    "categories": [
+      "party",
+      "rooftop"
+    ],
+    "price_from": 200,
+    "price_text": "$200 per person",
+    "time": "8:00pm – 2:00am",
+    "includes": [
+      "Four-hour beverage package",
+      "Roaming canapés"
+    ],
+    "fireworks": "City fireworks views",
+    "age": "18+",
+    "url": "https://www.eventbrite.com.au/e/goldilocks-nye-party-26-tickets-1998839370364",
+    "featured": false,
+    "blurb": "Four hours of drinks and roaming canapés on a Swanston St rooftop with front-row fireworks views."
+  },
+  {
+    "slug": "mirror-mirror-rooftop-nye",
+    "name": "Studio 54 NYE at Mirror Mirror Rooftop Lounge",
+    "venue": "Mirror Mirror Rooftop Lounge, 209 Clarendon St",
+    "suburb": "South Melbourne",
+    "area": "Southbank & South Wharf",
+    "categories": [
+      "party",
+      "rooftop"
+    ],
+    "price_from": 192,
+    "price_text": "From about $192 incl. Eventbrite fees",
+    "time": "From 8:00pm (drinks 8–11pm)",
+    "includes": [
+      "Free-flowing bubbles, beer, wine and soft drinks 8–11pm",
+      "Roaming canapés 9–11pm",
+      "DJs and photobooth"
+    ],
+    "fireworks": "City fireworks views",
+    "age": "18+",
+    "url": "https://www.eventbrite.com.au/e/nye-26-at-mirror-mirror-rooftop-lounge-tickets-1998832040440",
+    "featured": false,
+    "blurb": "A Studio 54 disco party on a South Melbourne rooftop looking back at the city fireworks."
+  },
+  {
+    "slug": "stolen-gem-rooftop-nye",
+    "name": "New Year's Eve at The Stolen Gem Rooftop Bar",
+    "venue": "The Stolen Gem Rooftop Bar, 388 Bourke St",
+    "suburb": "Melbourne CBD",
+    "area": "Melbourne CBD",
+    "categories": [
+      "party",
+      "rooftop"
+    ],
+    "price_from": 318,
+    "price_text": "About $318 incl. Eventbrite fees",
+    "time": "7:30pm – 12:30am",
+    "includes": [
+      "Five-hour beverage package incl. cocktails and French Champagne",
+      "Roaming canapés and grazing dishes",
+      "DJ and saxophone"
+    ],
+    "fireworks": "City fireworks views",
+    "age": "18+",
+    "url": "https://www.eventbrite.com.au/e/new-years-eve-the-stolen-gem-rooftop-bar-tickets-2001274252161",
+    "featured": false,
+    "blurb": "Five hours of cocktails, Champagne and canapés on a Bourke St rooftop with fireworks overhead."
+  },
+  {
+    "slug": "santana-rooftop-nye",
+    "name": "Jazz NYE at Santana Rooftop",
+    "venue": "Santana Rooftop Bar, Level 3, 169 Melbourne Pl",
+    "suburb": "Melbourne CBD",
+    "area": "Melbourne CBD",
+    "categories": [
+      "party",
+      "rooftop"
+    ],
+    "price_from": 249,
+    "price_text": "$249 per person",
+    "time": "8:00pm – 12:00am",
+    "includes": [
+      "Four-hour drinks package (spritzes, beer, wine, house spirits)",
+      "Live jazz"
+    ],
+    "fireworks": "City fireworks views",
+    "age": "18+",
+    "url": "https://www.santanarooftop.com/",
+    "featured": false,
+    "blurb": "A night of live jazz and a four-hour drinks package on a CBD laneway rooftop."
+  },
+  {
+    "slug": "langlands-nye",
+    "name": "New Year's Eve at Langlands",
+    "venue": "Langlands Restaurant & Bar, Level 25, 25 Downie St",
+    "suburb": "Melbourne CBD",
+    "area": "Melbourne CBD",
+    "categories": [
+      "party",
+      "dining",
+      "vantage"
+    ],
+    "price_from": 400,
+    "price_text": "$400 per person",
+    "time": "8:30pm – 1:00am",
+    "includes": [
+      "Bottomless Champagne",
+      "Curated menu incl. oysters with caviar",
+      "DJ and live saxophonist"
+    ],
+    "fireworks": "City fireworks views",
+    "age": "18+",
+    "url": "https://langlandsrestaurant.com/whats-on/",
+    "featured": false,
+    "blurb": "Bottomless Champagne and premium bites 25 floors up, with floor-to-ceiling windows for the midnight fireworks."
+  },
+  {
+    "slug": "blacksmith-bar-grill-nye",
+    "name": "NYE Dinner & Rooftop Party at Blacksmith Bar & Grill",
+    "venue": "Blacksmith Bar & Grill, Level 7, voco Melbourne Central, 30 Timothy Ln",
+    "suburb": "Melbourne CBD",
+    "area": "Melbourne CBD",
+    "categories": [
+      "dining",
+      "party",
+      "rooftop"
+    ],
+    "price_from": 250,
+    "price_text": "$250 – $450",
+    "time": "5:30pm – 1:00am",
+    "includes": [
+      "Five-course set menu",
+      "Free-flowing champagne, wine and cocktails",
+      "DJ and outdoor terrace"
+    ],
+    "fireworks": "City fireworks views",
+    "age": "Check with venue",
+    "url": "https://blacksmithbarandgrill.com/whats-on/new-years-eve",
+    "featured": false,
+    "blurb": "A five-course dinner with free-flowing drinks and a terrace for the midnight fireworks."
+  },
+  {
+    "slug": "marmelo-nye",
+    "name": "New Year's Eve at Marmelo",
+    "venue": "Marmelo, Ground Floor, 130 Russell St",
+    "suburb": "Melbourne CBD",
+    "area": "Melbourne CBD",
+    "categories": [
+      "dining"
+    ],
+    "price_from": 185,
+    "price_text": "$185 per person",
+    "time": "Sittings 5:00pm – 8:00pm or 8:00pm – 12:00am",
+    "includes": [
+      "Eight-dish Portuguese menu"
+    ],
+    "fireworks": "No direct view",
+    "age": "Check with venue",
+    "url": "https://www.marmelorestaurant.com.au/new-year-s-eve-2026",
+    "featured": false,
+    "blurb": "An eight-dish Portuguese menu built around Victorian summer produce, in two sittings."
+  },
+  {
+    "slug": "le-meridien-dolly-jazz-nye",
+    "name": "NYE Jazz Dinner at Dolly, Le Méridien",
+    "venue": "Dolly, Le Méridien Melbourne, 20 Bourke St",
+    "suburb": "Melbourne CBD",
+    "area": "Melbourne CBD",
+    "categories": [
+      "dining",
+      "fine-dining"
+    ],
+    "price_from": 219,
+    "price_text": "$219 per person",
+    "time": "7:30pm – 10:30pm (one sitting)",
+    "includes": [
+      "Five-course modern European dinner",
+      "G.H. Mumm Champagne on arrival",
+      "Live jazz by The Night Creatures"
+    ],
+    "fireworks": "No direct view",
+    "age": "Check with venue",
+    "url": "https://www.sevenrooms.com/experiences/dolly/new-years-eve-dinner-rooftop-party-5366769343021056",
+    "featured": false,
+    "blurb": "A Roaring Twenties jazz dinner show for just 80 guests in Le Méridien's underground bistro."
+  },
+  {
+    "slug": "pascale-qt-nye",
+    "name": "New Year's Eve at Pascale Bar & Grill",
+    "venue": "Pascale Bar & Grill, Level 1, QT Melbourne, 133 Russell St",
+    "suburb": "Melbourne CBD",
+    "area": "Melbourne CBD",
+    "categories": [
+      "dining"
+    ],
+    "price_from": 120,
+    "price_text": "$120 per person",
+    "time": "6:30pm – 10:00pm",
+    "includes": [
+      "Italian feast with house-made pasta and Gippsland beef"
+    ],
+    "fireworks": "No direct view",
+    "age": "Check with venue",
+    "url": "https://www.qthotels.com/melbourne/offers/eat-drink/new-years-eve-at-pascale-2026/",
+    "featured": false,
+    "blurb": "An Italian NYE feast at QT's Pascale, a floor below the Rooftop at QT party."
+  },
+  {
+    "slug": "yamagen-nye",
+    "name": "NYE Omakase at Yamagen",
+    "venue": "Yamagen, QT Melbourne, 6 Portland Ln",
+    "suburb": "Melbourne CBD",
+    "area": "Melbourne CBD",
+    "categories": [
+      "dining",
+      "fine-dining"
+    ],
+    "price_from": 130,
+    "price_text": "Early sitting $130 · celebratory sitting $175",
+    "time": "Early 5:30pm – 7:30pm · late 8:00pm – 11:00pm",
+    "includes": [
+      "Omakase menu",
+      "Robata grill",
+      "Vinyl DJ"
+    ],
+    "fireworks": "No direct view",
+    "age": "Check with venue",
+    "url": "https://www.qthotels.com/melbourne/offers/eat-drink/new-years-eve-at-yamagen/",
+    "featured": false,
+    "blurb": "Omakase menus off the robata with a vinyl DJ at QT's Japanese restaurant."
+  },
+  {
+    "slug": "taxi-kitchen-nye",
+    "name": "New Year's Eve at Taxi Kitchen",
+    "venue": "Taxi Kitchen, Level 1, Transport Hotel, Federation Square",
+    "suburb": "Melbourne CBD",
+    "area": "Melbourne CBD",
+    "categories": [
+      "dining",
+      "party"
+    ],
+    "price_from": 385,
+    "price_text": "$385pp + 4% booking fee, all-inclusive",
+    "time": "7:30pm – 12:30am",
+    "includes": [
+      "Cocktail on arrival",
+      "Five-course menu",
+      "Free-flowing spirits, sparkling, wine and beer",
+      "Disco DJ"
+    ],
+    "fireworks": "City fireworks views",
+    "age": "18+",
+    "url": "https://www.transporthotel.com.au/events/new-years-eve-at-taxi-kitchen",
+    "featured": false,
+    "blurb": "An all-inclusive five-course disco dinner overlooking Federation Square."
+  },
+  {
+    "slug": "terrace-bar-sheraton-nye-pre-party",
+    "name": "NYE Pre-Party at Terrace Bar",
+    "venue": "Terrace Bar, Level 3, Sheraton Melbourne, 27 Little Collins St",
+    "suburb": "Melbourne CBD",
+    "area": "Melbourne CBD",
+    "categories": [
+      "party",
+      "rooftop"
+    ],
+    "price_from": 127,
+    "price_text": "$127 per person",
+    "time": "4:30pm – 6:30pm",
+    "includes": [
+      "Two hours of free-flowing beer, wine, sparkling and cocktails",
+      "Roaming finger food"
+    ],
+    "fireworks": "No (afternoon event)",
+    "age": "18+",
+    "url": "https://www.sevenrooms.com/experiences/littlecollinsstreetkitchen/nye-pre-party-at-terrace-bar-5153110657187840",
+    "featured": false,
+    "blurb": "A two-hour free-flowing afternoon session to kick off the night before heading on to the fireworks."
+  },
+  {
+    "slug": "ocean-12-nye",
+    "name": "New Year's Eve at Ocean 12",
+    "venue": "Ocean 12, Level 3, 8 Whiteman St, Crown",
+    "suburb": "Southbank",
+    "area": "Southbank & South Wharf",
+    "categories": [
+      "party",
+      "rooftop"
+    ],
+    "price_from": 65,
+    "price_text": "GA from $65 · rooftop tables, karaoke rooms and VIP suites up to $2,195",
+    "time": "8:00pm – 2:00am",
+    "includes": [
+      "Rooftop terrace",
+      "Reserved tables with bottomless canapés and drinks (table packages)",
+      "Live entertainment"
+    ],
+    "fireworks": "City fireworks views",
+    "age": "18+",
+    "url": "https://www.ocean12.com.au/nye",
+    "featured": false,
+    "blurb": "Rooftop tables, karaoke rooms and GA entry above Southbank for Ocean 12's fifth NYE."
+  },
+  {
+    "slug": "melbourne-star-nye",
+    "name": "New Year's Eve on the Melbourne Star",
+    "venue": "Melbourne Star Observation Wheel, 101 Waterfront Way",
+    "suburb": "Docklands",
+    "area": "Docklands",
+    "categories": [
+      "family",
+      "vantage"
+    ],
+    "price_from": 45,
+    "price_text": "From $45 (family 9:30pm session) · midnight party packages and private cabins up to $6,000",
+    "time": "9:30pm session 8:00pm – 10:00pm · midnight party 10:30pm – 12:30am",
+    "includes": [
+      "Family session with kids' craft",
+      "Midnight package: drink on arrival, Italian canapés, beer, wine and spritz"
+    ],
+    "fireworks": "Both 9:30pm & midnight",
+    "age": "Family session all ages · midnight party 18+",
+    "url": "https://melbournestar.com.au/tickets-experiences#nye-2026",
+    "featured": false,
+    "blurb": "Ride the wheel for either the 9:30pm family fireworks or a midnight party in the air above Docklands."
+  },
+  {
+    "slug": "vibe-docklands-nye",
+    "name": "Family New Year's Eve at Vibe Docklands",
+    "venue": "Vibe Hotel Melbourne Docklands, 443 Docklands Dr",
+    "suburb": "Docklands",
+    "area": "Docklands",
+    "categories": [
+      "family",
+      "dining"
+    ],
+    "price_from": 149,
+    "price_text": "$149 adults · $79 children",
+    "time": "7:00pm – 12:00am",
+    "includes": [
+      "Bubbles on arrival (sparkling apple juice for kids)",
+      "Family canapé menu and dessert station",
+      "DJ, photo booth and prizes"
+    ],
+    "fireworks": "Both 9:30pm & midnight",
+    "age": "All ages",
+    "url": "https://www.opentable.com.au/booking/experiences-availability?rid=263801&experienceId=804485&shareReferrer=web",
+    "featured": false,
+    "blurb": "A family-friendly party with canapés, a DJ and views of both the 9:30pm and midnight Docklands fireworks."
+  },
+  {
+    "slug": "harbour-kitchen-docklands-nye",
+    "name": "Harbour Kitchen NYE Waterfront Fireworks Party",
+    "venue": "Harbour Kitchen, Shop 1, 800 Bourke St",
+    "suburb": "Docklands",
+    "area": "Docklands",
+    "categories": [
+      "party"
+    ],
+    "price_from": 170,
+    "price_text": "GA from $170 · VIP booths for 4–6 available",
+    "time": "7:00pm – 1:00am (drinks 8:00pm – 12:00am)",
+    "includes": [
+      "Four-hour beverage package",
+      "Gourmet roaming canapés",
+      "Live DJ",
+      "Indoor and outdoor waterfront areas"
+    ],
+    "fireworks": "Docklands fireworks views",
+    "age": "18+ (photo ID may be required)",
+    "url": "https://www.eventbrite.com.au/e/harbour-kitchen-nye-202627-waterfront-fireworks-party-in-docklands-tickets-1999850533781",
+    "featured": false,
+    "blurb": "A waterfront party on Victoria Harbour with a four-hour drinks package, canapés and a DJ."
+  },
+  {
+    "slug": "lady-cutler-nye-fireworks-cruise",
+    "name": "NYE Fireworks Cruise on the Lady Cutler Showboat",
+    "venue": "Lady Cutler Melbourne Showboat, 131 Harbour Esplanade",
+    "suburb": "Docklands",
+    "area": "On the Yarra & the Bay",
+    "categories": [
+      "cruise",
+      "party"
+    ],
+    "price_from": 275,
+    "price_text": "$275 per adult",
+    "time": "8:00pm – 1:00am",
+    "includes": [
+      "Five-hour cruise",
+      "Unlimited drinks package",
+      "Grazing plates, canapés, hot meals and dessert",
+      "Live DJ",
+      "Champagne toast at midnight"
+    ],
+    "fireworks": "Midnight on the water",
+    "age": "18+",
+    "url": "https://fareharbor.com/embeds/book/ladycutlermelbourneshowboat/items/674473/?full-items=yes&flow=1493887",
+    "featured": false,
+    "blurb": "A white-and-gold themed five-hour party cruise around the Yarra and harbour with unlimited drinks."
+  },
+  {
+    "slug": "hofbrauhaus-nye",
+    "name": "New Year's Eve at Hofbräuhaus",
+    "venue": "Hofbräuhaus Melbourne, 18-28 Market Ln",
+    "suburb": "Melbourne CBD",
+    "area": "Melbourne CBD",
+    "categories": [
+      "dining",
+      "family"
+    ],
+    "price_from": 40,
+    "price_text": "À la carte (about $40 – $65 per person)",
+    "time": "6:00pm – 12:00am (live music from 6:30pm)",
+    "includes": [
+      "Full German menu",
+      "Live Bavarian music"
+    ],
+    "fireworks": "No direct view",
+    "age": "All ages",
+    "url": "https://www.hofbrauhaus.com.au",
+    "featured": false,
+    "blurb": "No set menus, just steins, schnitzel and live Bavarian music in Chinatown."
+  },
+  {
+    "slug": "fortress-melbourne-nye",
+    "name": "Neon Nights NYE at Fortress Melbourne",
+    "venue": "Fortress Melbourne, Shop 25, 23 Caledonian Ln",
+    "suburb": "Melbourne CBD",
+    "area": "Melbourne CBD",
+    "categories": [
+      "party"
+    ],
+    "price_from": 25,
+    "price_text": "$25 per person",
+    "time": "7:00pm – 1:00am",
+    "includes": [
+      "Free play on every console, PC and board game",
+      "Glass of sparkling on arrival",
+      "Dance floor and midnight countdown"
+    ],
+    "fireworks": "No direct view",
+    "age": "18+",
+    "url": "https://events.humanitix.com/new-years-eve-party-neon-nights-fortress-melbourne",
+    "featured": false,
+    "blurb": "A neon gaming party with free play on every console and board game and a countdown on the dance floor."
+  },
+  {
+    "slug": "spiegel-haus-nye-madhouse",
+    "name": "The NYE Madhouse at Spiegel Haus",
+    "venue": "Spiegel Haus Melbourne, 217 Lonsdale St",
+    "suburb": "Melbourne CBD",
+    "area": "Melbourne CBD",
+    "categories": [
+      "party"
+    ],
+    "price_from": 23,
+    "price_text": "$23 – $44",
+    "time": "7:00pm – 3:00am",
+    "includes": [
+      "Multiple music arenas",
+      "Entertainment"
+    ],
+    "fireworks": "City fireworks views",
+    "age": "18+",
+    "url": "https://www.universe.com/events/the-nye-madhouse-tickets-FQ0WKS",
+    "featured": false,
+    "blurb": "A multi-arena party in the CBD running from sunset to 3am."
+  },
+  {
+    "slug": "storyville-nye",
+    "name": "NYE 26 at StoryVille",
+    "venue": "StoryVille, 185 Lonsdale St (via Waratah Pl)",
+    "suburb": "Melbourne CBD",
+    "area": "Melbourne CBD",
+    "categories": [
+      "party"
+    ],
+    "price_from": 54,
+    "price_text": "After-midnight entry about $54 incl. fees · all-inclusive package from 8pm via SevenRooms",
+    "time": "All-inclusive 8:00pm – 12:00am · after-party to 10:00am",
+    "includes": [
+      "All-inclusive package: unlimited drinks to midnight and canapés",
+      "After-midnight entry to 10am"
+    ],
+    "fireworks": "No direct view",
+    "age": "18+",
+    "url": "https://www.eventbrite.com.au/e/nye-26-after-midnight-storyville-melbourne-tickets-1999950413524",
+    "featured": false,
+    "blurb": "A storybook-themed bar party with an all-inclusive countdown and an after-party running to 10am."
+  },
+  {
+    "slug": "no35-sofitel-nye",
+    "name": "New Year's Eve at No35, Sofitel",
+    "venue": "No35 Restaurant, Sofitel Melbourne On Collins, 25 Collins St",
+    "suburb": "Melbourne CBD",
+    "area": "Melbourne CBD",
+    "categories": [
+      "fine-dining",
+      "dining"
+    ],
+    "price_from": 255,
+    "price_text": "$255 – $399",
+    "time": "Early 5:30pm – 8:00pm · late 8:30pm – 12:30am",
+    "includes": [
+      "Curated NYE menu, two sittings"
+    ],
+    "fireworks": "Skyline views",
+    "age": "Check with venue",
+    "url": "https://www.no35restaurant.com.au/whats-on/new-years-eve",
+    "featured": false,
+    "blurb": "A curated NYE menu high in the Sofitel, with an early sitting or a late one through midnight."
+  },
+  {
+    "slug": "trinity-st-kilda-nye",
+    "name": "A Century at Trinity: NYE in St Kilda",
+    "venue": "Trinity St Kilda, 2A Brighton Rd",
+    "suburb": "St Kilda",
+    "area": "St Kilda & Bayside",
+    "categories": [
+      "party",
+      "dining"
+    ],
+    "price_from": null,
+    "price_text": "See ticket page (four experiences)",
+    "time": "6:00pm – 1:00am",
+    "includes": [
+      "Four experiences across the venue",
+      "Music, dancing, food and drinks",
+      "Dress-by-decade theme"
+    ],
+    "fireworks": "No direct view",
+    "age": "18+ (check with venue)",
+    "url": "https://events.humanitix.com/100-years-at-trinity",
+    "featured": false,
+    "blurb": "Trinity marks its 1925 origins with a dress-by-decade NYE across four spaces in St Kilda."
   }
 ]
