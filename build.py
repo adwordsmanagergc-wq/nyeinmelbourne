@@ -18,11 +18,12 @@ CONFIG = {
     "site_name": "NYE in Melbourne",
     "site_url": "https://nyeinmelbourne.com",   # your live domain, no trailing slash
     "contact_email": "aj@metatapdigital.com",
-    "listing_price": 599,                              # AUD, inc GST
+    "listing_price": 450,                              # AUD, + GST
+    "top6_price": 1950,                              # AUD, + GST, Top 6 featured placement
     # Listing submissions are emailed to contact_email via FormSubmit (no account needed;
     # the first submission sends a one-time activation email to that inbox).
     "form_endpoint": "https://formsubmit.co/ajax/aj@metatapdigital.com",
-    # Stripe Payment Link (or similar) for the $599 listing fee. While it still contains
+    # Stripe Payment Link (or similar) for the $450 + GST listing fee. While it still contains
     # "YOUR_", submitters see a thank-you message and you email them an invoice instead.
     "payment_link": "https://buy.stripe.com/YOUR_PAYMENT_LINK",
     "year": 2026,
@@ -35,6 +36,8 @@ EVENTS = json.loads((ROOT / "data" / "events.json").read_text())
 TODAY = date.today().isoformat()
 Y, NY = CONFIG["year"], CONFIG["next_year"]
 URL = CONFIG["site_url"]
+P = CONFIG["listing_price"]
+T6 = f"{CONFIG['top6_price']:,}"
 
 CATEGORY_LABELS = {
     "party": "Parties",
@@ -142,6 +145,7 @@ def layout(path, title, description, body, schema=None, og_type="website", activ
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;800&family=Playfair+Display:wght@700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/style.css">
 {ld}
+<script>window.va = window.va || function () {{ (window.vaq = window.vaq || []).push(arguments); }};</script><script defer src="/_vercel/insights/script.js"></script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -167,7 +171,7 @@ def layout(path, title, description, body, schema=None, og_type="website", activ
 <li><a href="/melbourne-fireworks-vantage-points/">Vantage points</a></li><li><a href="/plan-your-night/">Fireworks times</a></li>
 <li><a href="/plan-your-night/#transport">Transport</a></li><li><a href="/#faq">FAQ</a></li></ul></div>
 <div><h4>Venues</h4><ul>
-<li><a href="/list-your-event/">List your event: ${CONFIG['listing_price']}</a></li>
+<li><a href="/list-your-event/">List your event: ${P} + GST</a></li>
 <li><a href="mailto:{CONFIG['contact_email']}">{CONFIG['contact_email']}</a></li></ul></div>
 </div>
 <p class="fine">NYE in Melbourne is an independent guide and is not affiliated with the City of Melbourne or the official Melbourne New Year's Eve event. Prices and details are supplied by venues or based on published information and may change. Always confirm with the venue before booking. We acknowledge the Wurundjeri Woi-wurrung and Bunurong peoples of the Kulin Nation, the Traditional Owners of the land and waters on which Melbourne stands. © {Y} {CONFIG['site_name']}.</p>
@@ -252,14 +256,14 @@ def season_section(p):
 <p class="muted" style="text-align:center;font-size:.8rem;margin:-6px 0 30px">Shows the typical seasonal pattern of search interest, not exact volumes.</p>
 <div class="grid">{cards}</div>
 <div class="band" style="margin-top:40px">
-<div><h2>One listing. The whole season.</h2><p>At typical riverside NYE prices of $150–$350 a head, a handful of bookings covers your ${p} listing. Everything after that is profit, with zero commission.</p></div>
+<div><h2>One listing. The whole season.</h2><p>At typical riverside NYE prices of $150–$350 a head, a handful of bookings covers your ${p} + GST listing. Everything after that is profit, with zero commission.</p></div>
 <a class="btn" href="#form">Claim your spot →</a></div>
 </div></section>"""
 
 
 def list_band():
     return f"""<section><div class="wrap"><div class="band">
-<div><h2>Selling NYE tickets in Melbourne?</h2><p>October to December is when Melbourne searches for its New Year's Eve plans. Get your event in front of them for ${CONFIG['listing_price']} flat, with no commission.</p></div>
+<div><h2>Selling NYE tickets in Melbourne?</h2><p>October to December is when Melbourne searches for its New Year's Eve plans. Get your event in front of them for a flat ${P} + GST, with no commission.</p></div>
 <a class="btn" href="/list-your-event/">List your event →</a></div></div></section>"""
 
 
@@ -311,7 +315,7 @@ FAQ = [
     ("Is NYE in Melbourne the official Melbourne New Year's Eve website?",
      "No. NYE in Melbourne is an independent guide and event directory. The official event is produced by the City of Melbourne at nye.melbourne.vic.gov.au. We bring together official information and bookable dinners, cruises and parties so you can plan the whole night in one place."),
     ("How do I list my New Year's Eve event on NYE in Melbourne?",
-     f"It's a one-off ${CONFIG['listing_price']} fee with no commission. Your event gets its own optimised page, a place in our directory and category pages, and a direct link to your booking page. <a href=\"/list-your-event/\">List your event here</a>."),
+     f"It's a one-off ${P} + GST fee with no commission, or ${T6} + GST for a Top 6 featured spot. Your event gets its own optimised page, a place in our directory and category pages, and a direct link to your booking page. <a href=\"/list-your-event/\">List your event here</a>."),
 ]
 
 
@@ -384,6 +388,30 @@ def vantage_table(rows=None):
 # --------------------------------------------------------------------------------------
 # Pages
 # --------------------------------------------------------------------------------------
+def quick_form(fid, heading, prices=False):
+    """Short listing form: event URL, company, contact, email, phone. Sends by email or WhatsApp."""
+    pkg = (f'<fieldset class="qf-pkg full"><legend>Package</legend>'
+           f'<label class="qf-opt"><input type="radio" name="package" value="Standard listing, ${P} + GST" checked>'
+           f'<span><b>${P}</b><small>+ GST</small><em>Standard listing</em></span></label>'
+           f'<label class="qf-opt qf-top6"><input type="radio" name="package" value="Top 6 featured, ${T6} + GST">'
+           f'<span><b>${T6}</b><small>+ GST</small><em>Top 6 featured</em></span></label></fieldset>')
+    sub = ("No commission. Live within one business day." if prices
+           else f"From ${P} + GST. No commission. Live within one business day.")
+    return f"""<form class="listing qf" id="{fid}" data-endpoint="{CONFIG['form_endpoint']}" data-payment="{CONFIG['payment_link']}" data-email="{CONFIG['contact_email']}">
+<div class="qf-head full"><p class="qf-title" id="{fid}-title">{heading}</p><p class="qf-sub">{sub}</p></div>
+{pkg}
+<div class="full"><label for="{fid}-url">Event URL *</label><input id="{fid}-url" name="event_url" type="url" required placeholder="https://"></div>
+<div class="full"><label for="{fid}-co">Company name *</label><input id="{fid}-co" name="company" required autocomplete="organization"></div>
+<div class="full"><label for="{fid}-contact">Contact name *</label><input id="{fid}-contact" name="contact_name" required autocomplete="name"></div>
+<div><label for="{fid}-email">Email *</label><input id="{fid}-email" name="email" type="email" required autocomplete="email"></div>
+<div><label for="{fid}-phone">Phone *</label><input id="{fid}-phone" name="phone" type="tel" required autocomplete="tel"></div>
+<input type="hidden" name="_subject" value="New {CONFIG['site_name']} listing request">
+<input type="hidden" name="_template" value="table"><input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off" aria-hidden="true">
+<div class="full"><button class="btn btn-primary" type="submit">Send my listing request →</button>
+<p class="form-status muted" aria-live="polite"></p></div>
+</form>"""
+
+
 def page_home():
     featured = [e for e in EVENTS if e.get("featured")]
     rest = [e for e in EVENTS if not e.get("featured")]
@@ -398,7 +426,12 @@ def page_home():
 {countdown()}
 <p class="cd-note">until the midnight fireworks over Melbourne</p>
 <div class="cta-row"><a class="btn btn-primary" href="#directory">Browse {n} NYE events</a><a class="btn btn-ghost" href="/melbourne-fireworks-vantage-points/">Free vantage points</a></div>
+<button type="button" class="list-pill" data-open-list><span class="list-pill-ic" aria-hidden="true">✦</span><span>List your event <b>from ${P} + GST</b></span></button>
 </div></section>
+<dialog class="list-modal" id="list-modal" aria-labelledby="hero-list-title">
+<button type="button" class="list-close" data-close-list aria-label="Close">&times;</button>
+{quick_form("hero-list", "List your NYE event")}
+</dialog>
 
 <div class="wrap"><div class="facts">
 <div class="fact"><b>9:30pm</b><span>Family fireworks, made for kids</span></div>
@@ -500,7 +533,7 @@ def page_category(c):
 <section style="padding-bottom:0"><div class="wrap two">
 <div class="panel"><h2 style="font-size:1.5rem">Booking tips</h2><ul class="ticks">{tips}</ul></div>
 <div><h2 style="font-size:1.5rem">{len(events)} options, compared</h2><p class="muted">Every listing shows a "from" price, what's included and which fireworks you'll see. Prices are per person and based on published packages, so always confirm the current price with the venue.</p>
-<a class="btn btn-primary" href="/list-your-event/">Add your venue: ${CONFIG['listing_price']}</a></div>
+<a class="btn btn-primary" href="/list-your-event/">Add your venue: ${P} + GST</a></div>
 </div></section>
 {directory(events, c['h1'], 'Filter and sort to find your night.')}
 {list_band()}"""
@@ -646,27 +679,25 @@ def page_plan():
 
 def page_list():
     p = CONFIG["listing_price"]
-    has_pay = "YOUR_" not in CONFIG["payment_link"]
-    form_sub = (f"Fill this in, then pay ${p} securely. We'll publish your page and email you the link." if has_pay
-                else f"Fill this in and we'll email you a ${p} invoice within one business day. Your page goes live once it's paid.")
-    submit_label = f"Continue to payment: ${p} →" if has_pay else "Send my listing request →"
-    cats = "".join(f'<option value="{k}">{v}</option>' for k, v in CATEGORY_LABELS.items() if k not in ("budget", "free"))
     faq = [
-        ("What do I get for $" + str(p) + "?", "A dedicated event page built for search, with Google Event structured data. You also get a listing in our main directory and the matching category pages (dinners, cruises, parties, family), a direct link to your own booking page, and edits until 31 December."),
-        ("Why should I list now rather than in December?", "Search interest in Melbourne New Year's Eve builds from October and peaks in the final weeks of December. Listing early means your page is live and indexed by Google for the whole season, not just the last-minute rush. New pages can take days or weeks to rank, so the earlier you're in, the more of the season you capture. It's the same $" + str(p) + " whenever you list."),
+        ("What do I get for $" + str(p) + " + GST?", "A dedicated event page built for search, with Google Event structured data. You also get a listing in our main directory and the matching category pages (dinners, cruises, parties, family), a direct link to your own booking page, and edits until 31 December."),
+        ("What is the Top 6 package?", "For $" + T6 + " + GST your event takes one of only six featured spots at the top of the home page and the directory, with a Featured badge, top placement on its category pages and everything in the standard listing. Spots are first come, first served."),
+        ("Why should I list now rather than in December?", "Search interest in Melbourne New Year's Eve builds from October and peaks in the final weeks of December. Listing early means your page is live and indexed by Google for the whole season, not just the last-minute rush. New pages can take days or weeks to rank, so the earlier you're in, the more of the season you capture. It's the same $" + str(p) + " + GST whenever you list."),
         ("Do you take commission on bookings?", "No. Guests book directly with you through your own link, and you keep 100% of every ticket."),
         ("How long does my listing stay live?", f"Your listing stays live until New Year's Day {NY}, then rolls into our archive. Previous listers get first right to renew for next year."),
         ("How fast will my listing go live?", "Usually within one business day of payment. We'll email you the link."),
         ("Can I update prices or details?", "Yes. Email us any changes (sold-out tiers, price releases, new acts) and we'll update your page."),
     ]
     body = f"""
-<section class="hero small"><canvas id="fw" aria-hidden="true"></canvas>{SKYLINE}
-<div class="wrap"><span class="eyebrow">For venues, promoters &amp; cruise operators</span>
+<section class="hero small hero--form"><canvas id="fw" aria-hidden="true"></canvas>{SKYLINE}
+<div class="wrap hero-split"><div class="hero-copy"><span class="eyebrow">For venues, promoters &amp; cruise operators</span>
 <h1>List your New Year's Eve event</h1>
 <p class="lead">October, November and December are when Melbourne searches for its New Year's Eve plans. Put your NYE {Y} event in front of people typing "NYE in Melbourne", "New Year's Eve Melbourne", "NYE dinner Melbourne" and "New Year's Eve cruise Melbourne" while they're choosing where to spend the night.</p>
 {countdown(mini=True)}
 <p class="cd-note" style="margin-top:0">left to sell. The NYE search season is on now.</p>
-<div class="cta-row"><a class="btn btn-primary" href="#form">List my event: ${p}</a><a class="btn btn-ghost" href="#season">Why now?</a></div></div></section>
+<div class="cta-row"><a class="btn btn-primary" href="#form">List my event: ${p} + GST</a><a class="btn btn-ghost" href="#season">Why now?</a></div></div>
+{quick_form("form", "Choose your package", prices=True)}
+</div></section>
 {season_section(p)}
 <section><div class="wrap two" style="align-items:start">
 <div>
@@ -681,10 +712,11 @@ def page_list():
 <li><b>Countdown traffic.</b> Interest builds from October and peaks in December, right when you're selling.</li>
 </ul>
 </div>
+<div class="pricing-stack">
 <div class="pricing">
 <span class="eyebrow">NYE {Y} listing</span>
 <div class="amount"><sup>$</sup>{p}</div>
-<p class="muted">AUD inc GST · one-off · no commission</p>
+<p class="muted">AUD + GST · one-off · no commission</p>
 <ul class="ticks">
 <li>Dedicated event page + Google Event schema</li>
 <li>Directory &amp; category page placement</li>
@@ -694,41 +726,33 @@ def page_list():
 </ul>
 <a class="btn btn-primary" href="#form" style="width:100%;justify-content:center">List my event →</a>
 </div>
-</div></section>
-<section class="alt" id="form"><div class="wrap" style="max-width:860px">
-<div class="section-head"><h2>Your event details</h2><p>{form_sub}</p></div>
-<form class="listing panel" data-endpoint="{CONFIG['form_endpoint']}" data-payment="{CONFIG['payment_link']}" data-email="{CONFIG['contact_email']}">
-<div><label for="f-name">Event name *</label><input id="f-name" name="event_name" required></div>
-<div><label for="f-venue">Venue *</label><input id="f-venue" name="venue" required></div>
-<div><label for="f-suburb">Suburb *</label><input id="f-suburb" name="suburb" required></div>
-<div><label for="f-cat">Type *</label><select id="f-cat" name="category" required>{cats}</select></div>
-<div><label for="f-price">Price from (AUD pp)</label><input id="f-price" name="price_from" inputmode="decimal" placeholder="e.g. 249"></div>
-<div><label for="f-time">Times</label><input id="f-time" name="times" placeholder="e.g. 7pm – 1am"></div>
-<div><label for="f-fw">Fireworks view</label><select id="f-fw" name="fireworks"><option>Both 9:30pm &amp; midnight</option><option>Midnight only</option><option>9:30pm only</option><option>Skyline / distant view</option><option>No view</option></select></div>
-<div><label for="f-age">Age</label><select id="f-age" name="age"><option>18+</option><option>All ages</option><option>Family-friendly</option></select></div>
-<div class="full"><label for="f-url">Booking URL *</label><input id="f-url" name="booking_url" type="url" required placeholder="https://"></div>
-<div class="full"><label for="f-desc">Description &amp; inclusions *</label><textarea id="f-desc" name="description" required placeholder="What makes your night special? Food, drinks, DJs, views…"></textarea></div>
-<div><label for="f-contact">Contact name *</label><input id="f-contact" name="contact_name" required></div>
-<div><label for="f-email">Email *</label><input id="f-email" name="email" type="email" required></div>
-<div><label for="f-phone">Phone</label><input id="f-phone" name="phone" type="tel"></div>
-<div><label for="f-abn">Business / ABN</label><input id="f-abn" name="business"></div>
-<input type="hidden" name="_subject" value="New NYE in Melbourne listing request (${p})">
-<input type="hidden" name="_template" value="table"><input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off" aria-hidden="true">
-<div class="full"><button class="btn btn-primary" type="submit">{submit_label}</button>
-<p class="form-status muted" aria-live="polite" style="margin:12px 0 0"></p></div>
-</form>
+<div class="pricing top6">
+<span class="eyebrow">Top 6 featured · only 6 spots</span>
+<div class="amount"><sup>$</sup>{T6}</div>
+<p class="muted">AUD + GST · one-off · no commission</p>
+<ul class="ticks">
+<li>One of 6 featured spots at the top of the home page</li>
+<li>Top of the directory &amp; your category pages</li>
+<li>Featured badge on your listing</li>
+<li>Everything in the standard listing</li>
+<li>First come, first served</li>
+</ul>
+<a class="btn btn-primary" href="#form" style="width:100%;justify-content:center">Get a Top 6 spot →</a>
+</div>
+</div>
 </div></section>
 <section><div class="wrap"><div class="section-head"><h2>Listing FAQ</h2></div><div class="faq">{faq_html(faq)}</div></div></section>"""
     service = {
         "@context": "https://schema.org", "@type": "Service", "name": f"NYE {Y} event listing",
         "provider": {"@type": "Organization", "name": CONFIG["site_name"], "url": URL + "/"},
         "areaServed": "Melbourne, VIC",
-        "offers": {"@type": "Offer", "price": p, "priceCurrency": "AUD", "url": URL + "/list-your-event/"},
+        "offers": [{"@type": "Offer", "name": "Standard listing", "price": p, "priceCurrency": "AUD", "url": URL + "/list-your-event/", "priceSpecification": {"@type": "PriceSpecification", "price": p, "priceCurrency": "AUD", "valueAddedTaxIncluded": False}},
+                   {"@type": "Offer", "name": "Top 6 featured", "price": CONFIG["top6_price"], "priceCurrency": "AUD", "url": URL + "/list-your-event/", "priceSpecification": {"@type": "PriceSpecification", "price": CONFIG["top6_price"], "priceCurrency": "AUD", "valueAddedTaxIncluded": False}}],
     }
     return layout(
         "/list-your-event/",
-        f"List Your New Year's Eve Event in Melbourne – ${p} | NYE in Melbourne",
-        f"Promote your Melbourne New Year's Eve {Y} party, dinner or cruise. ${p} flat fee, no commission: a dedicated SEO event page, directory placement and a direct booking link.",
+        f"List Your New Year's Eve Event in Melbourne – ${p} + GST | NYE in Melbourne",
+        f"Promote your Melbourne New Year's Eve {Y} party, dinner or cruise. ${p} + GST flat fee or ${T6} + GST for a Top 6 spot, no commission: a dedicated SEO event page, directory placement and a direct booking link.",
         body, schema=[service, faq_schema(faq), breadcrumbs(("Home", "/"), ("List your event", "/list-your-event/"))],
     )
 

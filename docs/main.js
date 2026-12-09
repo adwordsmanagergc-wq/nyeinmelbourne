@@ -129,8 +129,7 @@
   }
 
   // ---------- Listing form: save details, then go to payment ----------
-  var form = document.querySelector("form.listing");
-  if (form) {
+  document.querySelectorAll("form.listing").forEach(function (form) {
     form.addEventListener("submit", function (e) {
       e.preventDefault();
       var endpoint = form.dataset.endpoint, pay = form.dataset.payment, status = form.querySelector(".form-status");
@@ -160,7 +159,7 @@
         })
         .catch(function () { status.textContent = "Something went wrong. Please email us at " + form.dataset.email; submitBtn.disabled = false; });
     });
-  }
+  });
 })();
 
 // ---------- Floating WhatsApp + email contact, and email/WhatsApp choice on the listing form ----------
@@ -218,8 +217,8 @@
   });
 
   // Listing form: let buyers choose email or WhatsApp
-  var lf = document.querySelector("form.listing");
-  if (lf) {
+  var LABELS = { event_url: "Event URL", company: "Company", contact_name: "Contact", email: "Email", phone: "Phone", package: "Package" };
+  document.querySelectorAll("form.listing").forEach(function (lf) {
     var sub = lf.querySelector("button[type=submit]");
     if (sub) {
       var paid = /payment/i.test(sub.textContent);
@@ -229,7 +228,7 @@
       wa.innerHTML = WA_ICON + "<span>Send by WhatsApp</span>";
       var row = document.createElement("div"); row.className = "send-choice";
       var hint = document.createElement("p"); hint.className = "muted send-hint";
-      hint.textContent = "Choose how to send your listing: email, or WhatsApp us on +61 488 898 835.";
+      hint.textContent = "Send by email, or WhatsApp us on +61 488 898 835.";
       sub.parentNode.insertBefore(hint, sub);
       sub.parentNode.insertBefore(row, sub);
       row.appendChild(sub); row.appendChild(wa);
@@ -239,12 +238,26 @@
         var lines = ["Hi, I'd like to list my event on " + SITE + ".", ""];
         Array.from(new FormData(lf).entries()).forEach(function (p) {
           if (skip[p[0]] || !String(p[1]).trim()) return;
-          var k = p[0].replace(/_/g, " "); lines.push(k.charAt(0).toUpperCase() + k.slice(1) + ": " + p[1]);
+          var k = LABELS[p[0]] || p[0].replace(/_/g, " "); lines.push(k.charAt(0).toUpperCase() + k.slice(1) + ": " + p[1]);
         });
         window.open(waLink(lines.join("\n")), "_blank", "noopener");
         var st = lf.querySelector(".form-status");
         if (st) st.textContent = "WhatsApp should open with your details filled in. Press send and we'll reply with your invoice.";
       });
     }
-  }
+  });
+})();
+
+// ---------- Listing pop-up (home hero button) ----------
+(function () {
+  var dlg = document.getElementById("list-modal");
+  if (!dlg || typeof dlg.showModal !== "function") return;
+  var opener = null;
+  document.querySelectorAll("[data-open-list]").forEach(function (b) {
+    b.addEventListener("click", function () { opener = b; dlg.showModal(); var f = dlg.querySelector("input[type=url]"); if (f) f.focus(); });
+  });
+  var close = function () { dlg.close(); };
+  dlg.querySelector("[data-close-list]").addEventListener("click", close);
+  dlg.addEventListener("click", function (e) { if (e.target === dlg) close(); });
+  dlg.addEventListener("close", function () { if (opener) opener.focus(); });
 })();

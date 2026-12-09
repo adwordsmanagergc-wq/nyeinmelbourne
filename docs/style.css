@@ -218,3 +218,56 @@ footer a{color:var(--muted)}
 .btn-wa{background:#25d366;color:#05210f;box-shadow:0 8px 30px rgba(37,211,102,.3)}
 @media(max-width:600px){.cf{right:12px;bottom:12px}.cf-btn{width:50px;height:50px}}
 .event-layout>*{min-width:0}
+
+/* Pricing: standard + Top 6 */
+.pricing-stack{display:grid;gap:22px}
+.pricing-stack .pricing{width:100%;max-width:none;margin:0}
+.pricing.top6{background:linear-gradient(160deg,#3a2a0c,#1c1530 70%);border-color:var(--gold);box-shadow:0 30px 80px rgba(255,201,77,.18)}
+.pricing.top6 .amount{color:var(--gold)}
+
+/* Quick listing form in hero */
+.hero-split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,440px);gap:48px;align-items:center;text-align:left}
+.hero .hero-split{text-align:left}
+.hero-split .lead{margin-left:0}
+.hero-split .countdown,.hero-split .cta-row{justify-content:flex-start}
+.hero-split .cd-note{text-align:left}
+form.qf{gap:12px;padding:clamp(18px,2.4vw,26px);background:rgba(15,13,46,.82);border:1px solid var(--line);border-radius:var(--radius);backdrop-filter:blur(14px);box-shadow:0 24px 60px rgba(0,0,0,.45);scroll-margin-top:90px;text-align:left}
+.qf label{font-size:.8rem;margin-bottom:5px}
+.qf input{padding:10px 12px}
+.qf-title{font-family:"Playfair Display",Georgia,serif;font-weight:800;font-size:1.3rem;line-height:1.2;margin:0 0 4px}
+.qf-sub{font-size:.85rem;color:var(--muted);margin:0}
+.qf-pkg{display:grid;grid-template-columns:1fr 1fr;gap:10px;border:0;padding:0;margin:0;min-width:0}
+.qf-pkg legend{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.qf-opt{position:relative;cursor:pointer;margin:0;color:var(--text)}
+.qf-opt input{position:absolute;opacity:0;inset:0;width:100%;height:100%;margin:0}
+.qf-opt span{display:grid;grid-template-columns:auto 1fr;align-items:baseline;column-gap:6px;padding:12px 14px;border:1px solid var(--line);border-radius:14px;background:var(--bg2);transition:border-color .2s,background .2s}
+.qf-opt b{font-family:"Playfair Display",Georgia,serif;font-size:1.6rem;line-height:1;font-weight:800}
+.qf-opt small{font-size:.75rem;color:var(--muted)}
+.qf-opt em{grid-column:1/-1;font-style:normal;font-size:.8rem;color:var(--muted);margin-top:6px}
+.qf-opt:hover span{border-color:#4a40a0}
+.qf-opt input:checked+span{border-color:var(--gold);background:rgba(255,201,77,.1)}
+.qf-opt input:checked+span b{color:var(--gold)}
+.qf-opt input:focus-visible+span{outline:2px solid var(--violet);outline-offset:2px}
+.qf .send-hint{font-size:.8rem}
+.qf .send-choice{gap:8px}
+.qf .send-choice .btn{flex:1 1 150px;padding:12px 10px;font-size:.9rem;gap:6px;white-space:nowrap}
+.qf .form-status{margin:8px 0 0;font-size:.85rem}
+.qf .form-status:empty{display:none}
+@media(max-width:900px){.hero-split{grid-template-columns:1fr;gap:32px}}
+@media(max-width:640px){.hero-split .countdown{justify-content:center}}
+@media(max-width:420px){.qf-opt span{padding:10px 12px}.qf-opt b{font-size:1.3rem}}
+
+/* Home hero: list-your-event pill + pop-up */
+.list-pill{display:inline-flex;align-items:center;gap:10px;margin-top:20px;padding:8px 16px;border-radius:999px;border:1px solid rgba(255,201,77,.45);background:rgba(15,13,46,.55);color:var(--text);font:inherit;font-size:.9rem;cursor:pointer;backdrop-filter:blur(10px);transition:border-color .2s,background .2s}
+.list-pill b{color:var(--gold);font-weight:700}
+.list-pill-ic{color:var(--gold)}
+.list-pill:hover{border-color:var(--gold);background:rgba(255,201,77,.12)}
+.list-pill:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+.list-modal{width:min(460px,calc(100vw - 32px));max-height:calc(100dvh - 32px);padding:0;border:0;background:transparent;color:var(--text);overflow:auto}
+.list-modal::backdrop{background:rgba(4,3,14,.75);backdrop-filter:blur(4px)}
+.list-modal form.qf{background:var(--card);backdrop-filter:none}
+.list-close{position:absolute;top:10px;right:12px;z-index:1;width:36px;height:36px;border-radius:50%;border:1px solid var(--line);background:var(--bg2);color:var(--text);font-size:1.3rem;line-height:1;cursor:pointer}
+.list-close:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+.list-modal .qf-head{padding-right:40px}
+.list-modal[open]{animation:pop .25s ease-out}
+@keyframes pop{from{opacity:0;transform:translateY(12px) scale(.98)}to{opacity:1;transform:none}}
