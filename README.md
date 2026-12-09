@@ -4,8 +4,10 @@ An independent guide to Melbourne New Year's Eve: a live countdown, an events di
 
 ## How it works
 
-- `data/events.json`: every listing (name, venue, suburb, area, categories, price, inclusions, booking URL, `featured`).
-- `src/style.css`, `src/main.js`: the design, the countdown, the fireworks animation, the directory filters and the listing form.
+- `data/events.json`: every listing (name, venue, suburb, area, categories, price, inclusions, booking URL, `featured`, optional `priority`).
+- `src/style.css`: the design system shared with the other NYE city sites (ink base, bone text, one gold accent; Bricolage Grotesque, Geist and Geist Mono; Phosphor icons).
+- `src/main.js`: the rolling countdown, the canvas fireworks engine (hero bursts, click to launch, and the scroll-driven "night story"), scroll reveals, directory filters, featured rail, vantage map (Leaflet + OpenStreetMap), the listing form, the listing pop-up and the floating WhatsApp/email contact. Every animation has a `prefers-reduced-motion` fallback.
+- `src/img/`: Melbourne New Year's Eve photography from Wikimedia Commons (CC BY 2.0, credited in the site footer). `src/og.jpg` is the social share image (a screenshot of `docs/og.html`).
 - `build.py`: generates the full static site into `docs/`.
 
 ```bash
@@ -15,9 +17,10 @@ cd docs && python3 -m http.server    # preview at http://localhost:8000
 
 `build.py` generates:
 
-- Home page: countdown, filterable directory, timeline, vantage points and FAQ
+- Home page: hero with countdown and listing pop-up, area marquee, featured rail, category bento, filterable directory, hour-by-hour night story, vantage points and FAQ
 - Category landing pages: dinners, cruises, parties and family
-- Vantage points page
+- Vantage points page with an interactive map
+- About page
 - Planning guide: times, free public transport, road and bridge closures, alcohol rules and accessibility
 - List-your-event page with the $450 + GST and $1,950 + GST Top 6 offers and a short intake form (email or WhatsApp)
 - One SEO page per event, with `Event` schema
