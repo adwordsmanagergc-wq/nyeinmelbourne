@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Your NYE listing</title>
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/style.css">
+<style>
+body{background:#0b0d14;color:#f4f1ea;font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;margin:0}
+.k-wrap{max-width:620px;margin:0 auto;padding:32px 16px 64px}
+.k-logo{display:inline-block;font-weight:800;letter-spacing:.08em;color:#d8b26a;text-decoration:none;margin-bottom:28px}
+.k-card{background:#151925;border:1px solid #2a3042;border-radius:18px;padding:26px 22px}
+.k-card h1{font-size:1.7rem;line-height:1.2;margin:0 0 10px}
+.k-card p{color:#c9c4b8;line-height:1.55}
+.k-ev{list-style:none;padding:0;margin:14px 0 20px}
+.k-ev li{margin:6px 0}.k-ev a{color:#d8b26a}
+.k-pk{display:grid;gap:10px;margin:18px 0}
+.k-pk label{display:flex;gap:12px;align-items:flex-start;border:1px solid #2a3042;border-radius:12px;padding:14px;cursor:pointer}
+.k-pk input{margin-top:4px;accent-color:#d8b26a}
+.k-pk b{display:block;color:#f4f1ea}.k-pk span{color:#a9a395;font-size:.92rem}
+.k-pk label:has(input:checked){border-color:#d8b26a;background:#1c2130}
+.k-f{display:grid;gap:12px;margin:14px 0 20px}
+.k-f label{font-size:.85rem;color:#a9a395}
+.k-f input{width:100%;box-sizing:border-box;padding:12px;border-radius:10px;border:1px solid #2a3042;background:#0f121b;color:#f4f1ea;font:inherit}
+.k-btn{display:block;width:100%;padding:15px 18px;border:0;border-radius:999px;font-family:inherit;font-weight:700;font-size:1.05rem;line-height:1;cursor:pointer;background:#d8b26a;color:#14110a}
+.k-btn.k-out{background:transparent;color:#f4f1ea;border:1px solid #4a5068}
+.k-btn[disabled]{opacity:.6;cursor:wait}
+.k-alt{text-align:center;margin-top:16px;font-size:.92rem}.k-alt a{color:#d8b26a}
+.k-ok{display:none}.k-done .k-form{display:none}.k-done .k-ok{display:block}
+.k-st{min-height:1.2em;color:#e7a3a3;font-size:.92rem}
+</style>
+</head>
+<body>
+<main class="k-wrap">
+<a class="k-logo" id="k-home" href="/">NYE</a>
+<div class="k-card" id="k-card">
+<div class="k-form">
+<h1 id="k-h1">Keep your NYE listing</h1>
+<p id="k-lead">Confirm below and we'll email your invoice straight over. Your listing stays live in the meantime.</p>
+<ul class="k-ev" id="k-ev"></ul>
+<form id="k-frm" novalidate>
+<div class="k-pk" id="k-pk">
+<label><input type="radio" name="package" value="Standard listing ($450 + GST)" checked><span><b>Standard listing: $450 + GST</b>For the rest of the 2026 season. No commission.</span></label>
+<label><input type="radio" name="package" value="Top 6 featured ($1,950 + GST)"><span><b>Top 6 featured: $1,950 + GST</b>A featured spot at the top of the home page and directory.</span></label>
+</div>
+<div class="k-f" id="k-fields">
+<div><label for="k-biz">Business name</label><input id="k-biz" name="business" autocomplete="organization"></div>
+<div><label for="k-name">Your name</label><input id="k-name" name="contact_name" autocomplete="name"></div>
+<div><label for="k-mail">Email for the invoice *</label><input id="k-mail" name="email" type="email" required autocomplete="email"></div>
+</div>
+<p class="k-st" id="k-st" aria-live="polite"></p>
+<button class="k-btn" id="k-go" type="submit">Keep my listing</button>
+</form>
+<p class="k-alt" id="k-alt"></p>
+</div>
+<div class="k-ok">
+<h1 id="k-ok-h">Thank you!</h1>
+<p id="k-ok-p">We've got it and will email your invoice shortly.</p>
+</div>
+</div>
+</main>
+<script>
+(function(){
+  var ENDPOINT="https://formsubmit.co/ajax/aj@metatapdigital.com";
+  var CITIES={sydney:"Sydney",perth:"Perth",melbourne:"Melbourne",brisbane:"Brisbane",goldcoast:"Gold Coast"};
+  var q=new URLSearchParams(location.search);
+  var host=location.hostname.replace(/^www\./,"");
+  var city=q.get("c")||"";
+  var cityName=CITIES[city]||"";
+  var slugs=(q.get("s")||"").split(",").filter(Boolean);
+  var venue=q.get("v")||"";
+  var mail=q.get("m")||"";
+  var remove=q.get("a")==="remove";
+  document.getElementById("k-home").textContent=host.toUpperCase()||"NYE";
+  document.title=(remove?"Remove":"Keep")+" your NYE listing | "+host;
+  var ev=document.getElementById("k-ev");
+  slugs.forEach(function(s){var li=document.createElement("li");var a=document.createElement("a");a.href="/events/"+s+"/";a.target="_blank";a.rel="noopener";a.textContent=location.origin+"/events/"+s+"/";li.appendChild(a);ev.appendChild(li);});
+  document.getElementById("k-biz").value=venue;
+  document.getElementById("k-mail").value=mail;
+  var self=location.pathname;
+  var link=function(act){var p=new URLSearchParams(q);p.set("a",act);return self+"?"+p.toString();};
+  if(remove){
+    document.getElementById("k-h1").textContent="Remove your NYE listing";
+    document.getElementById("k-lead").textContent="No problem. Confirm below and we'll take your listing down. You won't hear from us about it again.";
+    document.getElementById("k-pk").style.display="none";
+    document.getElementById("k-fields").style.display="none";
+    document.getElementById("k-mail").required=false;
+    document.getElementById("k-go").textContent="Yes, remove my listing";
+    document.getElementById("k-go").className="k-btn k-out";
+    document.getElementById("k-alt").innerHTML='Changed your mind? <a href="'+link("keep")+'">Keep my listing instead</a>';
+  } else {
+    document.getElementById("k-alt").innerHTML='Don\'t need it? <a href="'+link("remove")+'">Remove my listing</a>';
+  }
+  var f=document.getElementById("k-frm"),st=document.getElementById("k-st"),b=document.getElementById("k-go");
+  f.addEventListener("submit",function(e){
+    e.preventDefault();
+    if(!remove && !f.reportValidity()) return;
+    var fd=new FormData(f);
+    var pkg=remove?"":(fd.get("package")||"");
+    var label=remove?"REMOVE LISTING":(/Top 6/.test(pkg)?"KEEP LISTING (TOP 6)":"KEEP LISTING (STANDARD)");
+    fd.set("action",remove?"Remove listing":"Keep listing");
+    if(remove){fd.delete("package");fd.set("business",venue);fd.set("email",mail);}
+    fd.set("city",cityName);
+    fd.set("site",host);
+    fd.set("listing_slugs",slugs.join(", "));
+    fd.set("listing_links",slugs.map(function(s){return location.origin+"/events/"+s+"/";}).join("  "));
+    fd.set("outreach_email",mail);
+    fd.set("_subject",label+": "+(venue||slugs.join(", "))+" ("+cityName+")");
+    fd.set("_template","table");
+    fd.set("_captcha","false");
+    b.disabled=true;st.textContent="";
+    fetch(ENDPOINT,{method:"POST",body:fd,headers:{Accept:"application/json"}})
+      .then(function(r){if(!r.ok)throw new Error();return r.json();})
+      .then(function(){
+        if(remove){document.getElementById("k-ok-h").textContent="Done, thanks for letting us know";document.getElementById("k-ok-p").textContent="We'll take your listing down shortly. Wishing you a brilliant New Year's Eve!";}
+        else{document.getElementById("k-ok-p").textContent="We've got it. Your listing stays live and we'll email your invoice to "+(fd.get("email")||"you")+" shortly.";}
+        document.getElementById("k-card").className="k-card k-done";
+      })
+      .catch(function(){b.disabled=false;st.innerHTML='Sorry, that didn\'t go through. Please just reply to our email with "'+(remove?"remove":"keep")+'", or email <a style="color:#d8b26a" href="mailto:admin@metatapdigital.com">admin@metatapdigital.com</a>.';});
+  });
+})();
+</script>
+</body>
+</html>

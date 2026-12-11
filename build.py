@@ -984,6 +984,8 @@ def build():
     (OUT / "404.html").write_text(page_404())
     shutil.copy(ROOT / "src" / "style.css", OUT / "style.css")
     shutil.copy(ROOT / "src" / "main.js", OUT / "main.js")
+    (OUT / "keep").mkdir(exist_ok=True)
+    shutil.copy(ROOT / "src" / "keep.html", OUT / "keep" / "index.html")
     shutil.copytree(ROOT / "src" / "img", OUT / "img")
     (OUT / "favicon.svg").write_text(FAVICON)
     (OUT / "og.html").write_text(OG_HTML)
