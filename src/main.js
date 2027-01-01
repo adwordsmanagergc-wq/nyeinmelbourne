@@ -5,8 +5,8 @@
   var $ = function (s, r) { return (r || document).querySelector(s); };
   var $$ = function (s, r) { return Array.prototype.slice.call((r || document).querySelectorAll(s)); };
 
-  // ---------- Countdown to midnight, 1 January 2027 in Melbourne (AEDT, UTC+11) ----------
-  var TARGET = Date.parse("2027-01-01T00:00:00+11:00");
+  // ---------- Countdown to midnight, 1 January 2028 in Melbourne (AEDT, UTC+11) ----------
+  var TARGET = Date.parse("2028-01-01T00:00:00+11:00");
   var pad = function (n) { return n < 10 ? "0" + n : String(n); };
   function setNum(el, v) {
     if (!el || el.textContent === v) return;
@@ -18,7 +18,7 @@
     var diff = TARGET - Date.now();
     $$("[data-countdown]").forEach(function (el) {
       if (diff <= 0) {
-        if (!el.dataset.done) { el.dataset.done = 1; el.innerHTML = '<span class="cd-n">Happy New Year 2027</span>'; }
+        if (!el.dataset.done) { el.dataset.done = 1; el.innerHTML = '<span class="cd-n">Happy New Year 2028</span>'; }
         return;
       }
       setNum($('[data-u="d"]', el), String(Math.floor(diff / 864e5)));

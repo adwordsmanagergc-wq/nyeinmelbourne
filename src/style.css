@@ -556,3 +556,19 @@ p{margin:0 0 1em;text-wrap:pretty}
 .list-modal .qf-head{padding-right:40px}
 .list-modal[open]{animation:pop .25s var(--ease-out)}
 @keyframes pop{from{opacity:0;transform:translateY(12px) scale(.98)}to{opacity:1;transform:none}}
+
+/* ---------- Past events, thank you, areas ---------- */
+.ev-past{display:inline-block;font:500 .7rem/1.5 var(--f-m);letter-spacing:.06em;text-transform:uppercase;color:var(--bone);border:1px solid var(--line-2);border-radius:var(--r-pill);padding:3px 10px;white-space:nowrap}
+.ev-top{flex-wrap:wrap;gap:8px}
+.thanks{padding:clamp(28px,4vw,48px) 0 0}
+.thanks-in{border:1px solid var(--line-2);border-left:3px solid var(--gold);border-radius:var(--r);background:var(--ink-1);padding:clamp(22px,3.5vw,40px)}
+.thanks-in h2{font-size:clamp(1.6rem,3vw,2.4rem);margin:.35em 0 .4em}
+.thanks-in p{max-width:68ch;margin:0}
+.thanks-ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}
+.areas{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(46%,230px),1fr));gap:12px}
+.areas a{display:block;height:100%;padding:16px 18px;border:1px solid var(--line);border-radius:var(--r-s);background:var(--ink-1);text-decoration:none}
+.areas a:hover{border-color:var(--gold)}
+.areas b{display:block;color:var(--bone);font-weight:600}.areas span{font-size:.85rem;color:var(--mute)}
+.ty-group{margin-top:40px}.ty-group h2{font-size:1.5rem}
+.ty-group ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:2px 28px}
+.ty-group li{padding:10px 0;border-bottom:1px solid var(--line)}.ty-group li span{display:block;font-size:.85rem;color:var(--mute)}

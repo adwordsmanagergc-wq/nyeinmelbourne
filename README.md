@@ -56,3 +56,9 @@ To regenerate `og.png`, open `docs/og.html` at 1200×630 and screenshot it.
 ## Data notes
 
 Listings in `data/events.json` were researched in October 2026. Where a venue had not yet published 2026 details, the `price_text` says which year the price comes from (for example "(2025 prices, 2026 TBC)") or shows TBA. Fireworks times, Celebration Zones, free public transport and closures are based on the City of Melbourne's 2025 event; update `FAQ`, `TIMELINE`, `VANTAGE` and the plan page in `build.py` once the 2026 program is announced at nye.melbourne.vic.gov.au.
+
+## Seasons and past events
+
+The guide pages target `CONFIG["year"]` (2027). Every event without a `season` ran on `CONFIG["past_year"]` (2026) and is shown as a past event: a "Past event" badge, a thank you note, no booking button and no offer in the schema.
+
+To list an event for the coming NYE, add `"season": 2027` to its entry in `data/events.json`, update its price, times and URL, then rebuild. It moves into "New Year's Eve 2027 events", with its Book button and offer schema back on.
